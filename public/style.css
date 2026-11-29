@@ -440,3 +440,9 @@ footer.site .note{color:inherit}
 .crest-s{width:28px;height:28px}
 .crest-m{width:40px;height:40px}
 .crest-l{width:64px;height:64px}
+.runs.trends{counter-reset:none}
+.runs.trends li{grid-template-columns:auto 1fr auto}
+.runs.trends .what span{overflow-wrap:anywhere}
+.runs.trends .what .sub{font-size:12px}
+.box>header{flex-wrap:wrap}
+.box>header .note{overflow-wrap:anywhere;white-space:normal;min-width:0}
