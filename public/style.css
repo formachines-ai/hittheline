@@ -409,11 +409,7 @@ footer.site a{color:#fff}
 
 /* ---------- site additions (templates in templates/*.html.j2) ---------- */
 .mono text{font-family:var(--head)}
-/* photo banner inside the answer card (team pages) */
-.answer>.ph{margin:-16px -16px var(--s4);border-radius:0}
-.answer>.ph img,.answer>.ph .ph-art{border-radius:0;aspect-ratio:16/9}
-.answer>.ph figcaption{padding:6px var(--s4) 0}
-.ph-pano img,.answer>.ph.ph-pano img{aspect-ratio:12/5}
+.ph-pano img{aspect-ratio:12/5}
 .answer .tag{margin-bottom:var(--s3)}
 .answer .who{margin-bottom:var(--s2)}
 .answer>.note{margin:0 0 var(--s2);color:var(--muted)}
@@ -433,9 +429,6 @@ footer.site .note{color:inherit}
 .links a .team{display:inline-flex;align-items:center;gap:var(--s2)}
 .potw>.note{margin-top:0}
 @media (min-width:700px){
-  .answer>.ph{margin:-24px -24px var(--s5)}
-  .answer>.ph img,.answer>.ph .ph-art{aspect-ratio:21/9}
-  .answer>.ph figcaption{padding:6px var(--s5) 0}
 }
 @media (prefers-reduced-motion:no-preference){a,.links a,.seg a,.chips a{transition:color .15s,background-color .15s}}
 
