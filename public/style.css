@@ -75,10 +75,14 @@ header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:0 var(--s4)
   background:radial-gradient(circle at 50% 42%,var(--gold) 0 5px,transparent 5.5px),
              linear-gradient(var(--gold),var(--gold)) 50% 70%/18px 2px no-repeat,var(--navy-deep);
   box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.18)}
-nav.leagues{flex:1 1 100%}
-nav.leagues ul{list-style:none;margin:0;padding:3px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--navy-deep);border-radius:var(--r-m)}
-nav.leagues a{display:flex;align-items:center;justify-content:center;min-height:38px;padding:0 var(--s1);border-radius:9px;color:var(--navy-ink);font-weight:700;font-size:var(--fs-s);text-decoration:none;text-align:center;line-height:1.1;overflow-wrap:anywhere;min-width:0}
+nav.leagues{flex:1 1 100%;min-width:0}
+nav.leagues ul{list-style:none;margin:0;padding:3px;display:flex;flex-wrap:nowrap;gap:3px;background:var(--navy-deep);border-radius:var(--r-m);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scrollbar-width:thin}
+nav.leagues li{flex:none;scroll-snap-align:start}
+/* current league first, so it is in view without JS */
+nav.leagues li:has(>a[aria-current]){order:-1}
+nav.leagues a{display:flex;align-items:center;justify-content:center;min-height:38px;padding:0 var(--s3);white-space:nowrap;border-radius:9px;color:var(--navy-ink);font-weight:700;font-size:var(--fs-s);text-decoration:none;text-align:center;line-height:1.1}
 nav.leagues a:hover{color:#fff}
+nav.leagues a:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
 nav.leagues a[aria-current]{background:var(--on-navy);color:var(--navy)}
 
 /* ---------- 4. Crumbs, page head ---------- */
@@ -309,7 +313,7 @@ main{overflow-wrap:break-word}
 @media (min-width:700px){
   :root{--fs-xl:2rem;--fs-num:4.5rem}
   header.site .wrap{flex-wrap:nowrap}
-  nav.leagues{flex:0 1 26rem;margin-left:auto}
+  nav.leagues{flex:1 1 0;margin-left:auto}
   .answer{padding:var(--s5)}
   .answer h1{font-size:1.5rem}
   .mono-l{width:72px;height:72px}
@@ -446,3 +450,4 @@ footer.site .note{color:inherit}
 .runs.trends .what .sub{font-size:12px}
 .box>header{flex-wrap:wrap}
 .box>header .note{overflow-wrap:anywhere;white-space:normal;min-width:0}
+@media (min-width:700px){header.site .wrap{padding-top:8px;padding-bottom:4px}}
