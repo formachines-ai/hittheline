@@ -454,3 +454,8 @@ footer.site .note{color:inherit}
 .teamgrid li.tt{display:flex;flex-direction:column;gap:2px}
 .teamgrid .tm{display:flex;flex-wrap:wrap;gap:2px 10px;padding:0 var(--s3);font-size:var(--fs-xs)}
 .teamgrid .tm a{color:var(--navy)}
+
+/* team page rows (T-0203): matches list reads as one line, not a flex row */
+.links.mlist li{padding:var(--s2) var(--s4);min-height:var(--tap);line-height:1.5}
+.links.mlist a{display:inline;min-height:0;padding:0;background:none}
+.links.mlist a::after{content:none}
