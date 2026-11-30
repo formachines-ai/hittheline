@@ -434,7 +434,8 @@ footer.site .note{color:inherit}
 
 /* crests: self-hosted club crests, same slots as the monograms */
 .crest{display:inline-block;vertical-align:middle;flex:none;object-fit:contain}
-.crest-s{width:28px;height:28px}
+.crest-xs{width:24px;height:24px}
+.crest-s{width:24px;height:24px}
 .crest-m{width:40px;height:40px}
 .crest-l{width:64px;height:64px}
 .runs.trends{counter-reset:none}
