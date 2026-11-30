@@ -174,6 +174,7 @@
 - [/ligue-2/match/2026-12-12-metz-vs-reims/](https://hittheline.com/ligue-2/match/2026-12-12-metz-vs-reims/): Match preview.
 - [/ligue-2/match/2026-12-12-pau-vs-saint-etienne/](https://hittheline.com/ligue-2/match/2026-12-12-pau-vs-saint-etienne/): Match preview.
 - [/ligue-2/match/2026-12-12-red-star-vs-grenoble-foot-38/](https://hittheline.com/ligue-2/match/2026-12-12-red-star-vs-grenoble-foot-38/): Match preview.
+- [/ligue-2/match/2026-12-14-sochaux-vs-montpellier/](https://hittheline.com/ligue-2/match/2026-12-14-sochaux-vs-montpellier/): Match preview.
 - [/primeira-liga/match/2026-11-27-cs-maritimo-vs-cd-nacional/](https://hittheline.com/primeira-liga/match/2026-11-27-cs-maritimo-vs-cd-nacional/): Match preview.
 - [/primeira-liga/match/2026-11-28-academico-viseu-vs-alverca/](https://hittheline.com/primeira-liga/match/2026-11-28-academico-viseu-vs-alverca/): Match preview.
 - [/primeira-liga/match/2026-11-28-fc-arouca-vs-rio-ave-fc/](https://hittheline.com/primeira-liga/match/2026-11-28-fc-arouca-vs-rio-ave-fc/): Match preview.
@@ -200,6 +201,7 @@
 - [/primeira-liga/match/2026-12-13-moreirense-fc-vs-famalicao/](https://hittheline.com/primeira-liga/match/2026-12-13-moreirense-fc-vs-famalicao/): Match preview.
 - [/primeira-liga/match/2026-12-13-porto-vs-estrela-amadora/](https://hittheline.com/primeira-liga/match/2026-12-13-porto-vs-estrela-amadora/): Match preview.
 - [/primeira-liga/match/2026-12-13-vitoria-guimaraes-vs-alverca/](https://hittheline.com/primeira-liga/match/2026-12-13-vitoria-guimaraes-vs-alverca/): Match preview.
+- [/primeira-liga/match/2026-12-14-benfica-vs-sporting-braga/](https://hittheline.com/primeira-liga/match/2026-12-14-benfica-vs-sporting-braga/): Match preview.
 - [/championship/form/](https://hittheline.com/championship/form/): Championship form guide: last 6 games, points and form by line, overall, home and away.
 - [/primeira-liga/form/](https://hittheline.com/primeira-liga/form/): Liga Portugal form guide: last 6 games, points and form by line, overall, home and away.
 - [/ligue-2/form/](https://hittheline.com/ligue-2/form/): Ligue 2 form guide: last 6 games, points and form by line, overall, home and away.
