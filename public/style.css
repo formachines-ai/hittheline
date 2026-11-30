@@ -459,3 +459,20 @@ footer.site .note{color:inherit}
 .links.mlist li{padding:var(--s2) var(--s4);min-height:var(--tap);line-height:1.5}
 .links.mlist a{display:inline;min-height:0;padding:0;background:none}
 .links.mlist a::after{content:none}
+
+/* league metric: the selected (key) line in the line switch (T-0211) */
+.chips a[aria-current]{background:var(--navy);color:#fff;border-color:var(--navy);font-weight:700}
+
+/* T-0210: no photo -> small monogram chip, never a full-height tile */
+.ph-nophoto .ph-art.ph-mini{width:64px;height:64px;aspect-ratio:auto;border-radius:var(--r-s)}
+.ph-nophoto .ph-art.ph-mini::after{display:none}
+.ph-nophoto .ph-mono-small{font-size:1.5rem}
+
+/* form page (T-0209): result letters of one team stay on one line */
+td .strip{display:inline-block;white-space:nowrap;word-spacing:.15em;letter-spacing:.05em;font-weight:700}
+
+/* T-0220: streaks anchors sit below the header and the target is marked */
+.runs.trends li[id],.plain li[id],.runs-t .team[id]{scroll-margin-top:90px}
+.runs.trends li:target,.plain li:target{background:#fff6cc;outline:2px solid var(--navy)}
+.runs-t tr:has(.team:target) th,.runs-t tr:has(.team:target) td{background:#fff6cc}
+.runs-t .team:target{outline:2px solid var(--navy)}
