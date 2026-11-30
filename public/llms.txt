@@ -201,7 +201,7 @@
 - [/primeira-liga/match/2026-12-13-porto-vs-estrela-amadora/](https://hittheline.com/primeira-liga/match/2026-12-13-porto-vs-estrela-amadora/): Match preview.
 - [/primeira-liga/match/2026-12-13-vitoria-guimaraes-vs-alverca/](https://hittheline.com/primeira-liga/match/2026-12-13-vitoria-guimaraes-vs-alverca/): Match preview.
 - [/championship/form/](https://hittheline.com/championship/form/): Championship form guide: last 6 games, points and form by line, overall, home and away.
-- [/primeira-liga/form/](https://hittheline.com/primeira-liga/form/): Primeira Liga form guide: last 6 games, points and form by line, overall, home and away.
+- [/primeira-liga/form/](https://hittheline.com/primeira-liga/form/): Liga Portugal form guide: last 6 games, points and form by line, overall, home and away.
 - [/ligue-2/form/](https://hittheline.com/ligue-2/form/): Ligue 2 form guide: last 6 games, points and form by line, overall, home and away.
 - [/premier-league/form/](https://hittheline.com/premier-league/form/): Premier League form guide: last 6 games, points and form by line, overall, home and away.
 - [/la-liga/form/](https://hittheline.com/la-liga/form/): La Liga form guide: last 6 games, points and form by line, overall, home and away.
@@ -211,7 +211,7 @@
 - [/2-bundesliga/form/](https://hittheline.com/2-bundesliga/form/): 2. Bundesliga form guide: last 6 games, points and form by line, overall, home and away.
 - [/belgian-pro-league/form/](https://hittheline.com/belgian-pro-league/form/): Belgian Pro League form guide: last 6 games, points and form by line, overall, home and away.
 - [/championship/talking-points/](https://hittheline.com/championship/talking-points/): Championship talking points: season facts, each linked to its source page.
-- [/primeira-liga/talking-points/](https://hittheline.com/primeira-liga/talking-points/): Primeira Liga talking points: season facts, each linked to its source page.
+- [/primeira-liga/talking-points/](https://hittheline.com/primeira-liga/talking-points/): Liga Portugal talking points: season facts, each linked to its source page.
 - [/ligue-2/talking-points/](https://hittheline.com/ligue-2/talking-points/): Ligue 2 talking points: season facts, each linked to its source page.
 - [/premier-league/talking-points/](https://hittheline.com/premier-league/talking-points/): Premier League talking points: season facts, each linked to its source page.
 - [/la-liga/talking-points/](https://hittheline.com/la-liga/talking-points/): La Liga talking points: season facts, each linked to its source page.
@@ -221,7 +221,7 @@
 - [/2-bundesliga/talking-points/](https://hittheline.com/2-bundesliga/talking-points/): 2. Bundesliga talking points: season facts, each linked to its source page.
 - [/belgian-pro-league/talking-points/](https://hittheline.com/belgian-pro-league/talking-points/): Belgian Pro League talking points: season facts, each linked to its source page.
 - [Championship streak alerts (RSS)](https://hittheline.com/championship/feed.xml): runs of 4+ games that are current or ended in the latest round. Current runs: https://hittheline.com/championship/streaks/
-- [Primeira Liga streak alerts (RSS)](https://hittheline.com/primeira-liga/feed.xml): runs of 4+ games that are current or ended in the latest round. Current runs: https://hittheline.com/primeira-liga/streaks/
+- [Liga Portugal streak alerts (RSS)](https://hittheline.com/primeira-liga/feed.xml): runs of 4+ games that are current or ended in the latest round. Current runs: https://hittheline.com/primeira-liga/streaks/
 - [Ligue 2 streak alerts (RSS)](https://hittheline.com/ligue-2/feed.xml): runs of 4+ games that are current or ended in the latest round. Current runs: https://hittheline.com/ligue-2/streaks/
 - [Premier League streak alerts (RSS)](https://hittheline.com/premier-league/feed.xml): runs of 4+ games that are current or ended in the latest round. Current runs: https://hittheline.com/premier-league/streaks/
 - [La Liga streak alerts (RSS)](https://hittheline.com/la-liga/feed.xml): runs of 4+ games that are current or ended in the latest round. Current runs: https://hittheline.com/la-liga/streaks/
