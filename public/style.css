@@ -389,7 +389,6 @@ nav.leagues a[aria-current]{background:#fff;color:var(--navy);box-shadow:0 1px 2
 .tile b{font-size:1.75rem}
 .box{background:#fff}
 .box>header{border-bottom:1px solid var(--line)}
-.box>header h2::before,.potw h2::before{content:"";display:inline-block;width:4px;height:.8em;margin-right:8px;border-radius:2px;background:var(--navy)}
 .lg>header{background:#fff;border-bottom:1px solid var(--line)}
 .lg dd.n{font-size:1.5rem}
 thead th,thead th.n{background:var(--page)}
@@ -477,3 +476,10 @@ td .strip{display:inline-block;white-space:nowrap;word-spacing:.15em;letter-spac
 .runs.trends li:target,.plain li:target{background:#fff6cc;outline:2px solid var(--navy)}
 .runs-t tr:has(.team:target) th,.runs-t tr:has(.team:target) td{background:#fff6cc}
 .runs-t .team:target{outline:2px solid var(--navy)}
+/* T-0276: partner review of the home page */
+.box>header h2::before,.potw h2::before{content:none;display:none}
+.leaders .pair,.standouts .pair{display:grid;grid-template-columns:minmax(0,1fr);gap:0 var(--s5,24px)}
+@media (min-width:700px){.leaders .pair,.standouts .pair{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lg dd .line,.lg dd .res,.runs .res,.trends .res{white-space:normal;overflow-wrap:anywhere}
+.lg dl div>dd:not(.n){min-width:0}
+.lg dd.n{align-self:start;white-space:nowrap}
