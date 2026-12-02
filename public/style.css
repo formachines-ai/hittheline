@@ -543,3 +543,11 @@ table.standings-t .fr-l{background:var(--muted);color:#fff}
   table.standings-t tbody th:has(.team){min-width:0}
   table.standings-t th,table.standings-t td{padding:8px 4px}
 }
+/* T-0390: talking points — one fact per row with its own anchor, date line and copy link */
+.facts{list-style:none;margin:0;padding:0}
+.facts li{border-top:1px solid var(--line);padding:var(--s2) var(--s4);scroll-margin-top:var(--s4)}
+.facts li:first-child{border-top:0}
+.facts li:target{background:var(--card)}
+.facts p{margin:0;overflow-wrap:anywhere}
+.facts .factmeta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s2);margin-top:var(--s1)}
+.facts .copylink{display:inline-flex;align-items:center;min-height:var(--tap);font-weight:600}
