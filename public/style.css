@@ -376,6 +376,7 @@ nav.leagues a[aria-current]{background:#fff;color:var(--navy);box-shadow:0 1px 2
 .answer .big b{font-weight:800;letter-spacing:-.01em}
 .answer .big b small{color:var(--muted)}
 .answer .big .pct{color:var(--navy);font:800 2rem/1 var(--num)}
+.answer .big .side{font-weight:700;color:var(--muted);flex-basis:100%;margin-top:var(--s1)}
 .answer .says,.spot p{color:var(--muted)}
 .strip li{background:var(--chip);border-radius:3px}
 .strip li.o{background:var(--navy)}
