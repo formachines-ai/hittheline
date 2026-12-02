@@ -483,3 +483,28 @@ td .strip{display:inline-block;white-space:nowrap;word-spacing:.15em;letter-spac
 .lg dd .line,.lg dd .res,.runs .res,.trends .res{white-space:normal;overflow-wrap:anywhere}
 .lg dl div>dd:not(.n){min-width:0}
 .lg dd.n{align-self:start;white-space:nowrap}
+
+/* T-0322: at < 700 px wide tables become stacked cards: the row header on top,
+   then one "label  value" line per cell (labels from data-label). No table is wider than the phone. */
+@media (max-width:699px){
+  table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  table.stack,table.stack tbody,table.stack tr{display:block;width:100%}
+  table.stack tr{border-top:1px solid var(--line);padding:6px 0;background:var(--card)}
+  table.stack tbody th,table.stack td{display:block;border-top:0;padding:3px 12px;white-space:normal}
+  table.stack tbody th:has(.team){min-width:0}
+  table.stack td{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s2);text-align:right}
+  table.stack td::before{content:attr(data-label);flex:0 1 auto;text-align:left;color:var(--muted);font-size:var(--fs-xs);font-weight:600}
+  table.stack td.n{white-space:normal}
+  /* labels that cannot sit in data-label: form strip, match key lines (team names from --l1..--l4) */
+  table.stack td:has(>.strip)::before{content:"Form"}
+  table.key-venue.stack td:nth-of-type(1)::before{content:var(--l1)}
+  table.key-venue.stack td:nth-of-type(2)::before{content:var(--l2)}
+  table.key-venue.stack td:nth-of-type(3)::before{content:var(--l3)}
+  table.key-venue.stack td:nth-of-type(4)::before{content:var(--l4)}
+}
+/* T-0323 (b): text placed straight in a card (about, /leagues/, archive) keeps the card's inner padding */
+.box>p,.box>ol,.box>ul:not(.links),.box>dl{margin-left:var(--s4);margin-right:var(--s4)}
+.box>p:last-child,.box>ul:not(.links):last-child{margin-bottom:var(--s4)}
+.links li:not(:has(>a)){padding:var(--s2) var(--s4)}
+/* T-0324: ended runs on the round page are neutral grey, no arrow */
+.res.ended{background:var(--chip);color:var(--muted)}

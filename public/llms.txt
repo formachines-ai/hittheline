@@ -7,7 +7,7 @@
 - Team pages: `/<league>/<team>/<metric>/` (corners, cards, goals, btts), for example `/championship/leeds/corners/`. One team, one metric: every line as k of n games, home and away split, by half, last matches.
 - League summaries: `/<league>/corners/`, `/<league>/cards/`, `/<league>/goals/`, `/<league>/btts/`. Every team against every line.
 - Streaks: `/<league>/streaks/`. Current runs over or under a line.
-- Rounds: `/<league>/round/<n>/`. Per matchweek: runs started and ended, biggest movers in share over the line, matches with most corners and cards. `/<league>/round/` points to the latest.
+- Rounds: `/<league>/round/<n>/`. Per matchweek: every match with score, corners, cards, goals, BTTS and key lines over; runs of 4+ started and ended; matches with most corners and cards. `/<league>/round/` points to the latest.
 
 ## League pages
 
