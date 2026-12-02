@@ -528,3 +528,18 @@ header.site .tagline{flex:none;margin:0 0 0 calc(var(--s2) - var(--s4));white-sp
 .box>header{flex-wrap:wrap}
 .box>header .tip[open]{flex-basis:100%}
 .box>header .tip .tip-body{display:block;margin:var(--s2) 0 0;max-width:100%;overflow-wrap:anywhere}
+
+/* T-0386: league hub standings table; on phones the form column is hidden so Pos, Team, P, Pts (and GD) fit */
+.standings details>summary{cursor:pointer;display:flex;align-items:baseline;gap:var(--s2);flex-wrap:wrap}
+.standings details>summary h2{display:inline;margin:0}
+table.standings-t td.num,table.standings-t th.num{text-align:right;white-space:nowrap}
+table.standings-t tbody th{font-weight:600;text-align:left}
+table.standings-t .fr{display:inline-block;min-width:1.4em;text-align:center;font:700 var(--fs-xs)/1.6 var(--num);border-radius:3px;margin-right:2px}
+table.standings-t .fr-w{background:var(--navy);color:#fff}
+table.standings-t .fr-d{background:var(--line);color:var(--ink)}
+table.standings-t .fr-l{background:var(--muted);color:#fff}
+@media (max-width:699px){
+  table.standings-t .form6{display:none}
+  table.standings-t tbody th:has(.team){min-width:0}
+  table.standings-t th,table.standings-t td{padding:8px 4px}
+}
