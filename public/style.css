@@ -508,3 +508,15 @@ td .strip{display:inline-block;white-space:nowrap;word-spacing:.15em;letter-spac
 .links li:not(:has(>a)){padding:var(--s2) var(--s4)}
 /* T-0324: ended runs on the round page are neutral grey, no arrow */
 .res.ended{background:var(--chip);color:var(--muted)}
+
+/* T-0377: hub fixtures row — date, crests + names, fact, all inside the padded link */
+.links.fixtures .fx{display:flex;flex-direction:column;gap:2px;min-width:0}
+.links.fixtures .fx-teams{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s1,4px) var(--s2)}
+.links.fixtures .fx-date{font-weight:400}
+.links.fixtures .fx-v{font-weight:400;color:var(--muted,inherit)}
+.links.fixtures .fx small{font-weight:400;color:var(--muted,inherit)}
+
+/* site tagline next to the wordmark (T-0371): one line, hidden rather than wrapped on very narrow screens */
+header.site .tagline{flex:none;margin:0 0 0 calc(var(--s2) - var(--s4));white-space:nowrap;font-size:12px;line-height:1.2;color:var(--muted,#5b6472);font-weight:600}
+@media (max-width:359px){header.site .tagline{display:none}}
+@media (min-width:700px){header.site .tagline{font-size:var(--fs-s)}}

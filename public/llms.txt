@@ -236,6 +236,6 @@
 ## Notes
 
 - Leagues: 2. Bundesliga, Belgian Pro League, Bundesliga, Championship, How We Count, La Liga, Ligue 1, Ligue 2, Premier League, Primeira Liga, Serie A.
-- Each page shows "Data as of YYYY-MM-DD"; matches with data defects are not published.
+- Each page shows "Data as of D Mon YYYY" (for example "Data as of 25 Nov 2026"); matches with data defects are not published.
 - Statistics only, no gambling content, no tracking.
 - Sitemap: https://hittheline.com/sitemap.xml
