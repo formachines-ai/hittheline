@@ -520,3 +520,10 @@ td .strip{display:inline-block;white-space:nowrap;word-spacing:.15em;letter-spac
 header.site .tagline{flex:none;margin:0 0 0 calc(var(--s2) - var(--s4));white-space:nowrap;font-size:12px;line-height:1.2;color:var(--muted,#5b6472);font-weight:600}
 @media (max-width:359px){header.site .tagline{display:none}}
 @media (min-width:700px){header.site .tagline{font-size:var(--fs-s)}}
+/* T-0382: «Against equals» ? tooltip — no JS, opens in the flow so it fits a 390 px phone */
+.box>header .tip{flex:none;font-size:14px;font-weight:400}
+.box>header .tip summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;min-width:24px;border:1px solid var(--line);border-radius:50%;font-weight:700}
+.box>header .tip summary::-webkit-details-marker{display:none}
+.box>header{flex-wrap:wrap}
+.box>header .tip[open]{flex-basis:100%}
+.box>header .tip .tip-body{display:block;margin:var(--s2) 0 0;max-width:100%;overflow-wrap:anywhere}
