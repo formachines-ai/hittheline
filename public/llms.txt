@@ -44,6 +44,7 @@
 - [/championship/corners-by-half/](https://hittheline.com/championship/corners-by-half/): Championship corners by half: first and second half, every team against every line.
 - [/championship/corners/](https://hittheline.com/championship/corners/): Championship corners: every team against every line.
 - [/championship/goals/](https://hittheline.com/championship/goals/): Championship total goals: every team against every line.
+- [/championship/numbers-vs-outcome/](https://hittheline.com/championship/numbers-vs-outcome/): Championship numbers vs outcome: pre-match claims on corners, cards and goals and whether they held, misses included.
 - [/championship/streaks/](https://hittheline.com/championship/streaks/): Championship current runs over or under a line.
 - [/how-we-count/](https://hittheline.com/how-we-count/): How We Count league hub with links to every summary and the streaks page.
 - [/la-liga/](https://hittheline.com/la-liga/): La Liga league hub with links to every summary and the streaks page.
