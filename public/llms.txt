@@ -143,6 +143,7 @@
 - [/championship/match/2026-12-12-west-ham-united-vs-bristol-city/](https://hittheline.com/championship/match/2026-12-12-west-ham-united-vs-bristol-city/): Match preview.
 - [/championship/match/2026-12-12-wolverhampton-wanderers-vs-millwall/](https://hittheline.com/championship/match/2026-12-12-wolverhampton-wanderers-vs-millwall/): Match preview.
 - [/championship/match/2026-12-13-lincoln-city-vs-norwich-city/](https://hittheline.com/championship/match/2026-12-13-lincoln-city-vs-norwich-city/): Match preview.
+- [/championship/match/2026-12-18-west-bromwich-albion-vs-sheffield-united/](https://hittheline.com/championship/match/2026-12-18-west-bromwich-albion-vs-sheffield-united/): Match preview.
 - [/ligue-2/match/2026-11-20-annecy-vs-clermont/](https://hittheline.com/ligue-2/match/2026-11-20-annecy-vs-clermont/): Match preview.
 - [/ligue-2/match/2026-11-20-guingamp-vs-rodez/](https://hittheline.com/ligue-2/match/2026-11-20-guingamp-vs-rodez/): Match preview.
 - [/ligue-2/match/2026-11-20-metz-vs-boulogne/](https://hittheline.com/ligue-2/match/2026-11-20-metz-vs-boulogne/): Match preview.
