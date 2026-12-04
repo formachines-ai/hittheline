@@ -543,6 +543,18 @@ table.standings-t .fr-l{background:var(--muted);color:#fff}
   table.standings-t tbody th:has(.team){min-width:0}
   table.standings-t th,table.standings-t td{padding:8px 4px}
 }
+
+/* T-0388: header «Find a team» (shown by /find.js; hidden without JS) */
+.find{position:relative;flex:1 1 100%;margin:6px 0 4px}
+.find label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.find input{width:100%;box-sizing:border-box;min-height:44px;padding:0 12px;font:inherit;font-size:1rem;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:10px}
+.find input:focus-visible{outline:2px solid var(--navy);outline-offset:1px}
+.find ul{position:absolute;z-index:20;left:0;right:0;top:100%;margin:4px 0 0;padding:4px;list-style:none;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.14);max-height:60vh;overflow-y:auto}
+.find li a{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 8px;min-height:44px;padding:4px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-weight:700}
+.find li a span{color:var(--muted);font-weight:400;font-size:var(--fs-s)}
+.find li[aria-selected=true] a,.find li a:hover{background:var(--chip)}
+.find li.none{padding:10px;color:var(--muted)}
+@media (min-width:700px){.find{flex:0 1 260px;margin:0 0 0 auto}}
 /* T-0390: talking points — one fact per row with its own anchor, date line and copy link */
 .facts{list-style:none;margin:0;padding:0}
 .facts li{border-top:1px solid var(--line);padding:var(--s2) var(--s4);scroll-margin-top:var(--s4)}
