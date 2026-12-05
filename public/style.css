@@ -144,6 +144,7 @@ nav.leagues a[aria-current]{background:var(--on-navy);color:var(--navy)}
 .box>header .note,.box>.box-h .note{margin:0;font-weight:700;white-space:nowrap}
 .box .body{padding:var(--s2) var(--s4) var(--s4)}
 .box .body p:first-child{margin-top:var(--s2)}
+.box .body .review-headline{margin:var(--s2) 0 0;font-size:1.15rem;line-height:1.3}
 .prose p{margin:var(--s2) 0}
 
 /* ---------- 10. Tables ---------- */
