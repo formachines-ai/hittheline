@@ -75,7 +75,9 @@ header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:0 var(--s4)
   background:radial-gradient(circle at 50% 42%,var(--gold) 0 5px,transparent 5.5px),
              linear-gradient(var(--gold),var(--gold)) 50% 70%/18px 2px no-repeat,var(--navy-deep);
   box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.18)}
-nav.leagues{flex:1 1 100%;min-width:0}
+/* T-0506: the switcher is its own full-width row under the header bar */
+nav.leagues{min-width:0}
+nav.leagues .wrap{padding-top:6px;padding-bottom:6px}
 nav.leagues ul{list-style:none;margin:0;padding:3px;display:flex;flex-wrap:nowrap;gap:3px;background:var(--navy-deep);border-radius:var(--r-m);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scrollbar-width:thin}
 nav.leagues li{flex:none;scroll-snap-align:start}
 /* current league first, so it is in view without JS */
@@ -314,7 +316,6 @@ main{overflow-wrap:break-word}
 @media (min-width:700px){
   :root{--fs-xl:2rem;--fs-num:4.5rem}
   header.site .wrap{flex-wrap:nowrap}
-  nav.leagues{flex:1 1 0;margin-left:auto}
   .answer{padding:var(--s5)}
   .answer h1{font-size:1.5rem}
   .mono-l{width:72px;height:72px}
@@ -365,6 +366,11 @@ nav.leagues ul{background:var(--chip)}
 nav.leagues a{color:var(--muted);font-size:.9375rem}
 nav.leagues a:hover{color:var(--ink)}
 nav.leagues a[aria-current]{background:#fff;color:var(--navy);box-shadow:0 1px 2px rgba(0,0,0,.14)}
+nav.leagues{background:#fff;border-bottom:1px solid var(--line)}
+/* T-0506: narrow screens scroll the row; fades at the edges show there is more (scroll shadows, no JS) */
+nav.leagues ul{background:linear-gradient(90deg,var(--chip) 40%,rgba(255,255,255,0)) 0 0/28px 100% no-repeat local,linear-gradient(270deg,var(--chip) 40%,rgba(255,255,255,0)) 100% 0/28px 100% no-repeat local,linear-gradient(90deg,rgba(11,31,58,.28),rgba(11,31,58,0)) 0 0/14px 100% no-repeat scroll,linear-gradient(270deg,rgba(11,31,58,.28),rgba(11,31,58,0)) 100% 0/14px 100% no-repeat scroll,var(--chip)}
+/* T-0506: from 700 px every league name is in view: the row wraps, nothing is cut or hidden */
+@media (min-width:700px){nav.leagues ul{flex-wrap:wrap;overflow-x:visible;background:var(--chip)}}
 .seg{background:var(--chip);border:0}
 .seg a{font-size:.9375rem}
 .seg a[aria-current]{background:#fff;color:var(--navy);box-shadow:0 1px 2px rgba(0,0,0,.14)}
