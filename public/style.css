@@ -480,7 +480,7 @@ footer.site .note{color:inherit}
 td .strip{display:inline-block;white-space:nowrap;word-spacing:.15em;letter-spacing:.05em;font-weight:700}
 
 /* T-0220: streaks anchors sit below the header and the target is marked */
-.runs.trends li[id],.plain li[id],.runs-t .team[id]{scroll-margin-top:90px}
+.runs.trends li[id],.runs.trends .what span[id],.plain li[id],.runs-t .team[id]{scroll-margin-top:90px}
 .runs.trends li:target,.plain li:target{background:#fff6cc;outline:2px solid var(--navy)}
 .runs-t tr:has(.team:target) th,.runs-t tr:has(.team:target) td{background:#fff6cc}
 .runs-t .team:target{outline:2px solid var(--navy)}
