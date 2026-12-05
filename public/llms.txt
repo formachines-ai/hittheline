@@ -168,6 +168,17 @@
 - [/championship/match/2026-12-12-wolverhampton-wanderers-vs-millwall/](https://hittheline.com/championship/match/2026-12-12-wolverhampton-wanderers-vs-millwall/): Match preview.
 - [/championship/match/2026-12-13-lincoln-city-vs-norwich-city/](https://hittheline.com/championship/match/2026-12-13-lincoln-city-vs-norwich-city/): Match preview.
 - [/championship/match/2026-12-18-west-bromwich-albion-vs-sheffield-united/](https://hittheline.com/championship/match/2026-12-18-west-bromwich-albion-vs-sheffield-united/): Match preview.
+- [/championship/match/2026-12-19-birmingham-city-vs-west-ham-united/](https://hittheline.com/championship/match/2026-12-19-birmingham-city-vs-west-ham-united/): Match preview.
+- [/championship/match/2026-12-19-bristol-city-vs-cardiff-city/](https://hittheline.com/championship/match/2026-12-19-bristol-city-vs-cardiff-city/): Match preview.
+- [/championship/match/2026-12-19-burnley-vs-stoke-city/](https://hittheline.com/championship/match/2026-12-19-burnley-vs-stoke-city/): Match preview.
+- [/championship/match/2026-12-19-derby-county-vs-lincoln-city/](https://hittheline.com/championship/match/2026-12-19-derby-county-vs-lincoln-city/): Match preview.
+- [/championship/match/2026-12-19-middlesbrough-vs-portsmouth/](https://hittheline.com/championship/match/2026-12-19-middlesbrough-vs-portsmouth/): Match preview.
+- [/championship/match/2026-12-19-millwall-vs-charlton-athletic/](https://hittheline.com/championship/match/2026-12-19-millwall-vs-charlton-athletic/): Match preview.
+- [/championship/match/2026-12-19-norwich-city-vs-wolverhampton-wanderers/](https://hittheline.com/championship/match/2026-12-19-norwich-city-vs-wolverhampton-wanderers/): Match preview.
+- [/championship/match/2026-12-19-southampton-vs-blackburn-rovers/](https://hittheline.com/championship/match/2026-12-19-southampton-vs-blackburn-rovers/): Match preview.
+- [/championship/match/2026-12-19-swansea-city-vs-preston-north-end/](https://hittheline.com/championship/match/2026-12-19-swansea-city-vs-preston-north-end/): Match preview.
+- [/championship/match/2026-12-19-watford-vs-bolton-wanderers/](https://hittheline.com/championship/match/2026-12-19-watford-vs-bolton-wanderers/): Match preview.
+- [/championship/match/2026-12-19-wrexham-vs-queens-park-rangers/](https://hittheline.com/championship/match/2026-12-19-wrexham-vs-queens-park-rangers/): Match preview.
 - [/ligue-2/match/2026-12-04-annecy-vs-laval/](https://hittheline.com/ligue-2/match/2026-12-04-annecy-vs-laval/): Match preview.
 - [/ligue-2/match/2026-12-04-boulogne-vs-pau/](https://hittheline.com/ligue-2/match/2026-12-04-boulogne-vs-pau/): Match preview.
 - [/ligue-2/match/2026-12-04-clermont-vs-metz/](https://hittheline.com/ligue-2/match/2026-12-04-clermont-vs-metz/): Match preview.
@@ -213,6 +224,8 @@
 - [/primeira-liga/match/2026-12-13-porto-vs-estrela-amadora/](https://hittheline.com/primeira-liga/match/2026-12-13-porto-vs-estrela-amadora/): Match preview.
 - [/primeira-liga/match/2026-12-13-vitoria-guimaraes-vs-alverca/](https://hittheline.com/primeira-liga/match/2026-12-13-vitoria-guimaraes-vs-alverca/): Match preview.
 - [/primeira-liga/match/2026-12-14-benfica-vs-sporting-braga/](https://hittheline.com/primeira-liga/match/2026-12-14-benfica-vs-sporting-braga/): Match preview.
+- [/primeira-liga/match/2026-12-19-alverca-vs-gil-vicente/](https://hittheline.com/primeira-liga/match/2026-12-19-alverca-vs-gil-vicente/): Match preview.
+- [/primeira-liga/match/2026-12-19-fc-arouca-vs-casa-pia/](https://hittheline.com/primeira-liga/match/2026-12-19-fc-arouca-vs-casa-pia/): Match preview.
 - [/championship/form/](https://hittheline.com/championship/form/): Championship form guide: last 6 games, points and form by line, overall, home and away.
 - [/primeira-liga/form/](https://hittheline.com/primeira-liga/form/): Liga Portugal form guide: last 6 games, points and form by line, overall, home and away.
 - [/ligue-2/form/](https://hittheline.com/ligue-2/form/): Ligue 2 form guide: last 6 games, points and form by line, overall, home and away.
