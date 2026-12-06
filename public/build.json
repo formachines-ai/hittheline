@@ -1,7 +1,7 @@
 {
   "data_date": "2026-12-05",
-  "built_at": "2026-12-06T09:56:46Z",
-  "source_commit": "63a5f769fc7a3b7522dcd7b7f944524442ab54d7",
+  "built_at": "2026-12-06T10:08:06Z",
+  "source_commit": "9b7e846f80cdfe4507237dfd5c388810025d90f1",
   "leagues": [
     "2-bundesliga",
     "belgian-pro-league",
@@ -13,5 +13,37 @@
     "premier-league",
     "primeira-liga",
     "serie-a"
+  ],
+  "stale_previews": [
+    "2026-12-18-west-bromwich-albion-vs-sheffield-united",
+    "2026-12-19-birmingham-city-vs-west-ham-united",
+    "2026-12-19-bristol-city-vs-cardiff-city",
+    "2026-12-19-middlesbrough-vs-portsmouth",
+    "2026-12-19-swansea-city-vs-preston-north-end",
+    "2026-12-26-cardiff-city-vs-millwall",
+    "2026-12-29-watford-vs-wolverhampton-wanderers",
+    "2026-12-29-west-bromwich-albion-vs-preston-north-end",
+    "2026-12-29-wrexham-vs-blackburn-rovers",
+    "2027-01-01-millwall-vs-wolverhampton-wanderers",
+    "2027-01-23-birmingham-city-vs-lincoln-city",
+    "2027-01-23-blackburn-rovers-vs-swansea-city",
+    "2027-01-23-bristol-city-vs-bolton-wanderers",
+    "2027-01-23-charlton-athletic-vs-middlesbrough",
+    "2027-01-23-derby-county-vs-millwall",
+    "2027-01-23-watford-vs-norwich-city",
+    "2027-01-23-wrexham-vs-sheffield-united",
+    "2027-01-26-bolton-wanderers-vs-charlton-athletic",
+    "2027-01-26-millwall-vs-birmingham-city",
+    "2027-01-26-norwich-city-vs-derby-county",
+    "2027-01-26-southampton-vs-west-bromwich-albion",
+    "2027-01-26-stoke-city-vs-blackburn-rovers",
+    "2027-01-27-middlesbrough-vs-wrexham",
+    "2027-01-27-west-ham-united-vs-cardiff-city",
+    "2027-01-27-wolverhampton-wanderers-vs-bristol-city",
+    "2027-01-30-bolton-wanderers-vs-derby-county",
+    "2027-01-30-burnley-vs-cardiff-city",
+    "2027-01-30-middlesbrough-vs-watford",
+    "2027-01-30-millwall-vs-west-bromwich-albion",
+    "2027-02-13-queens-park-rangers-vs-west-bromwich-albion"
   ]
 }
