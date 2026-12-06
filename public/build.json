@@ -1,7 +1,7 @@
 {
   "data_date": "2026-12-05",
-  "built_at": "2026-12-06T10:52:57Z",
-  "source_commit": "6780ce757d07bf3ddf69aa8f74e25c5f7f9b4908",
+  "built_at": "2026-12-06T11:38:03Z",
+  "source_commit": "b736a5aa7ffc440cdfb47c6bff6fc2ed69f035ec",
   "leagues": [
     "2-bundesliga",
     "belgian-pro-league",
@@ -23,7 +23,6 @@
     "2026-12-26-cardiff-city-vs-millwall",
     "2026-12-29-watford-vs-wolverhampton-wanderers",
     "2026-12-29-west-bromwich-albion-vs-preston-north-end",
-    "2026-12-29-wrexham-vs-blackburn-rovers",
     "2027-01-01-millwall-vs-wolverhampton-wanderers",
     "2027-01-23-birmingham-city-vs-lincoln-city",
     "2027-01-23-blackburn-rovers-vs-swansea-city",
