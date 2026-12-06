@@ -308,6 +308,8 @@ main{overflow-wrap:break-word}
   tbody th:has(.team){min-width:8.5rem}
   .team{gap:6px}
   .res{padding:3px 6px}
+  /* T-0559: home streak badges wrap inside their card instead of running past it */
+  .lg dd .res,.runs .res,.spot .big .line .res{white-space:normal;max-width:100%;overflow-wrap:anywhere;line-height:1.25}
   .meter{width:44px}
   td.date{font-size:.6875rem;letter-spacing:-.02em}
 }
