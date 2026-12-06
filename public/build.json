@@ -1,7 +1,7 @@
 {
   "data_date": "2026-12-06",
-  "built_at": "2026-12-06T21:48:12Z",
-  "source_commit": "440faf83af051392cb0807f20a9a899083d783f6",
+  "built_at": "2026-12-06T22:48:10Z",
+  "source_commit": "3077f03aed03c91142ff8845939233af6fbf0463",
   "leagues": [
     "2-bundesliga",
     "belgian-pro-league",
@@ -15,6 +15,7 @@
     "serie-a"
   ],
   "stale_previews": [
+    "2026-12-07-alverca-vs-moreirense-fc",
     "2026-12-18-west-bromwich-albion-vs-sheffield-united",
     "2026-12-19-birmingham-city-vs-west-ham-united",
     "2026-12-19-bristol-city-vs-cardiff-city",
