@@ -505,6 +505,7 @@ td .strip{display:inline-block;white-space:nowrap;word-spacing:.15em;letter-spac
   table.stack td{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s2);text-align:right}
   table.stack td::before{content:attr(data-label);flex:0 1 auto;text-align:left;color:var(--muted);font-size:var(--fs-xs);font-weight:600}
   table.stack td.n{white-space:normal}
+  table.stack caption{display:block;width:100%}
   /* labels that cannot sit in data-label: form strip, match key lines (team names from --l1..--l4) */
   table.stack td:has(>.strip)::before{content:"Form"}
   table.key-venue.stack td:nth-of-type(1)::before{content:var(--l1)}
