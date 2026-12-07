@@ -1,7 +1,7 @@
 {
   "data_date": "2026-12-06",
-  "built_at": "2026-12-07T08:23:04Z",
-  "source_commit": "c974dd16d5a2b33331281ba8e2c4bd067cc07d6b",
+  "built_at": "2026-12-07T08:58:12Z",
+  "source_commit": "89012559ee315d67771434c5bd2f81b9a8299760",
   "leagues": [
     "2-bundesliga",
     "belgian-pro-league",
@@ -56,12 +56,11 @@
     "2027-02-13-queens-park-rangers-vs-west-bromwich-albion"
   ],
   "reviews": {
-    "from_draft": 185,
-    "from_snapshot": 14,
+    "from_draft": 186,
+    "from_snapshot": 13,
     "unpublished": 0,
     "snapshot_stems": [
       "2026-12-06-famalicao-vs-academico-viseu",
-      "2026-12-12-preston-north-end-vs-middlesbrough",
       "2026-12-29-middlesbrough-vs-bolton-wanderers",
       "2026-12-29-norwich-city-vs-charlton-athletic",
       "2026-12-29-swansea-city-vs-queens-park-rangers",
