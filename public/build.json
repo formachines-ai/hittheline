@@ -1,7 +1,7 @@
 {
   "data_date": "2026-12-06",
-  "built_at": "2026-12-07T13:43:06Z",
-  "source_commit": "235c11dd97ad16b72b01c862af7863a993699771",
+  "built_at": "2026-12-07T14:03:10Z",
+  "source_commit": "ad20b412a9d28d24be35b9fb77c7acb71fce39f7",
   "leagues": [
     "2-bundesliga",
     "belgian-pro-league",
@@ -55,7 +55,7 @@
     "2027-02-13-queens-park-rangers-vs-west-bromwich-albion"
   ],
   "reviews": {
-    "from_draft": 190,
+    "from_draft": 192,
     "from_snapshot": 14,
     "unpublished": 0,
     "snapshot_stems": [
@@ -76,7 +76,7 @@
     ],
     "unpublished_stems": [],
     "snapshot_store": {
-      "count": 204,
+      "count": 206,
       "stems": [
         "2026-11-21-bolton-wanderers-vs-portsmouth",
         "2026-11-21-lincoln-city-vs-wrexham",
@@ -164,9 +164,11 @@
         "2026-12-12-stoke-city-vs-west-bromwich-albion",
         "2026-12-12-west-ham-united-vs-bristol-city",
         "2026-12-12-wolverhampton-wanderers-vs-millwall",
+        "2026-12-13-casa-pia-vs-cd-nacional",
         "2026-12-13-lincoln-city-vs-norwich-city",
         "2026-12-13-porto-vs-estrela-amadora",
         "2026-12-14-benfica-vs-sporting-braga",
+        "2026-12-14-sochaux-vs-montpellier",
         "2026-12-18-west-bromwich-albion-vs-sheffield-united",
         "2026-12-19-birmingham-city-vs-west-ham-united",
         "2026-12-19-bristol-city-vs-cardiff-city",
