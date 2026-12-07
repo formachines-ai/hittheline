@@ -260,16 +260,16 @@
 - [Ligue 1 streak alerts (RSS)](https://hittheline.com/ligue-1/feed.xml): runs of 4+ games that are current or ended in the latest round. Current runs: https://hittheline.com/ligue-1/streaks/
 - [2. Bundesliga streak alerts (RSS)](https://hittheline.com/2-bundesliga/feed.xml): runs of 4+ games that are current or ended in the latest round. Current runs: https://hittheline.com/2-bundesliga/streaks/
 - [Belgian Pro League streak alerts (RSS)](https://hittheline.com/belgian-pro-league/feed.xml): runs of 4+ games that are current or ended in the latest round. Current runs: https://hittheline.com/belgian-pro-league/streaks/
-- Championship streaks on the line (RSS): https://hittheline.com/championship/streaks.xml - fixtures of the next 7 days where a team's current run is on the line, each linked to its match page.
-- Liga Portugal streaks on the line (RSS): https://hittheline.com/primeira-liga/streaks.xml - fixtures of the next 7 days where a team's current run is on the line, each linked to its match page.
-- Ligue 2 streaks on the line (RSS): https://hittheline.com/ligue-2/streaks.xml - fixtures of the next 7 days where a team's current run is on the line, each linked to its match page.
-- Premier League streaks on the line (RSS): https://hittheline.com/premier-league/streaks.xml - fixtures of the next 7 days where a team's current run is on the line, each linked to its match page.
-- La Liga streaks on the line (RSS): https://hittheline.com/la-liga/streaks.xml - fixtures of the next 7 days where a team's current run is on the line, each linked to its match page.
-- Serie A streaks on the line (RSS): https://hittheline.com/serie-a/streaks.xml - fixtures of the next 7 days where a team's current run is on the line, each linked to its match page.
-- Bundesliga streaks on the line (RSS): https://hittheline.com/bundesliga/streaks.xml - fixtures of the next 7 days where a team's current run is on the line, each linked to its match page.
-- Ligue 1 streaks on the line (RSS): https://hittheline.com/ligue-1/streaks.xml - fixtures of the next 7 days where a team's current run is on the line, each linked to its match page.
-- 2. Bundesliga streaks on the line (RSS): https://hittheline.com/2-bundesliga/streaks.xml - fixtures of the next 7 days where a team's current run is on the line, each linked to its match page.
-- Belgian Pro League streaks on the line (RSS): https://hittheline.com/belgian-pro-league/streaks.xml - fixtures of the next 7 days where a team's current run is on the line, each linked to its match page.
+- [Championship streaks on the line (RSS)](https://hittheline.com/championship/streaks.xml): fixtures of the next 7 days where a team's current run is on the line, each linked to its match page.
+- [Liga Portugal streaks on the line (RSS)](https://hittheline.com/primeira-liga/streaks.xml): fixtures of the next 7 days where a team's current run is on the line, each linked to its match page.
+- [Ligue 2 streaks on the line (RSS)](https://hittheline.com/ligue-2/streaks.xml): fixtures of the next 7 days where a team's current run is on the line, each linked to its match page.
+- [Premier League streaks on the line (RSS)](https://hittheline.com/premier-league/streaks.xml): fixtures of the next 7 days where a team's current run is on the line, each linked to its match page.
+- [La Liga streaks on the line (RSS)](https://hittheline.com/la-liga/streaks.xml): fixtures of the next 7 days where a team's current run is on the line, each linked to its match page.
+- [Serie A streaks on the line (RSS)](https://hittheline.com/serie-a/streaks.xml): fixtures of the next 7 days where a team's current run is on the line, each linked to its match page.
+- [Bundesliga streaks on the line (RSS)](https://hittheline.com/bundesliga/streaks.xml): fixtures of the next 7 days where a team's current run is on the line, each linked to its match page.
+- [Ligue 1 streaks on the line (RSS)](https://hittheline.com/ligue-1/streaks.xml): fixtures of the next 7 days where a team's current run is on the line, each linked to its match page.
+- [2. Bundesliga streaks on the line (RSS)](https://hittheline.com/2-bundesliga/streaks.xml): fixtures of the next 7 days where a team's current run is on the line, each linked to its match page.
+- [Belgian Pro League streaks on the line (RSS)](https://hittheline.com/belgian-pro-league/streaks.xml): fixtures of the next 7 days where a team's current run is on the line, each linked to its match page.
 
 ## Notes
 
