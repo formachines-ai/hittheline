@@ -1,7 +1,7 @@
 {
   "data_date": "2026-12-06",
-  "built_at": "2026-12-07T13:03:09Z",
-  "source_commit": "9721d6d24d28ffde1e87d0dfecc3e81fff0ae33d",
+  "built_at": "2026-12-07T13:23:09Z",
+  "source_commit": "16e89f2c6f76d8c67d1c46fde12b2f2682f5eaf3",
   "leagues": [
     "2-bundesliga",
     "belgian-pro-league",
@@ -15,7 +15,6 @@
     "serie-a"
   ],
   "stale_previews": [
-    "2026-12-07-alverca-vs-moreirense-fc",
     "2026-12-18-west-bromwich-albion-vs-sheffield-united",
     "2026-12-19-birmingham-city-vs-west-ham-united",
     "2026-12-19-bristol-city-vs-cardiff-city",
@@ -56,11 +55,12 @@
     "2027-02-13-queens-park-rangers-vs-west-bromwich-albion"
   ],
   "reviews": {
-    "from_draft": 186,
-    "from_snapshot": 13,
+    "from_draft": 190,
+    "from_snapshot": 14,
     "unpublished": 0,
     "snapshot_stems": [
       "2026-12-06-famalicao-vs-academico-viseu",
+      "2026-12-07-alverca-vs-moreirense-fc",
       "2026-12-29-middlesbrough-vs-bolton-wanderers",
       "2026-12-29-norwich-city-vs-charlton-athletic",
       "2026-12-29-swansea-city-vs-queens-park-rangers",
@@ -76,7 +76,7 @@
     ],
     "unpublished_stems": [],
     "snapshot_store": {
-      "count": 199,
+      "count": 204,
       "stems": [
         "2026-11-21-bolton-wanderers-vs-portsmouth",
         "2026-11-21-lincoln-city-vs-wrexham",
@@ -152,6 +152,9 @@
         "2026-12-12-blackburn-rovers-vs-derby-county",
         "2026-12-12-cardiff-city-vs-southampton",
         "2026-12-12-charlton-athletic-vs-swansea-city",
+        "2026-12-12-cs-maritimo-vs-rio-ave-fc",
+        "2026-12-12-gd-estoril-praia-vs-santa-clara",
+        "2026-12-12-gil-vicente-vs-sporting-cp",
         "2026-12-12-pau-vs-saint-etienne",
         "2026-12-12-portsmouth-vs-birmingham-city",
         "2026-12-12-preston-north-end-vs-middlesbrough",
@@ -162,6 +165,8 @@
         "2026-12-12-west-ham-united-vs-bristol-city",
         "2026-12-12-wolverhampton-wanderers-vs-millwall",
         "2026-12-13-lincoln-city-vs-norwich-city",
+        "2026-12-13-porto-vs-estrela-amadora",
+        "2026-12-14-benfica-vs-sporting-braga",
         "2026-12-18-west-bromwich-albion-vs-sheffield-united",
         "2026-12-19-birmingham-city-vs-west-ham-united",
         "2026-12-19-bristol-city-vs-cardiff-city",
