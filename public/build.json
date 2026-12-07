@@ -1,7 +1,7 @@
 {
   "data_date": "2026-12-06",
-  "built_at": "2026-12-07T06:53:01Z",
-  "source_commit": "677841878574580c37837decea7e8b6221551c76",
+  "built_at": "2026-12-07T07:53:03Z",
+  "source_commit": "412fad9112a30ff9fe7b0b420b2993528f4a8497",
   "leagues": [
     "2-bundesliga",
     "belgian-pro-league",
@@ -26,6 +26,7 @@
     "2026-12-29-burnley-vs-lincoln-city",
     "2026-12-29-watford-vs-wolverhampton-wanderers",
     "2026-12-29-west-bromwich-albion-vs-preston-north-end",
+    "2026-12-29-wrexham-vs-blackburn-rovers",
     "2027-01-01-burnley-vs-sheffield-united",
     "2027-01-01-middlesbrough-vs-preston-north-end",
     "2027-01-01-millwall-vs-wolverhampton-wanderers",
@@ -55,8 +56,8 @@
     "2027-02-13-queens-park-rangers-vs-west-bromwich-albion"
   ],
   "reviews": {
-    "from_draft": 183,
-    "from_snapshot": 16,
+    "from_draft": 185,
+    "from_snapshot": 14,
     "unpublished": 0,
     "snapshot_stems": [
       "2026-12-06-famalicao-vs-academico-viseu",
@@ -64,7 +65,6 @@
       "2026-12-29-middlesbrough-vs-bolton-wanderers",
       "2026-12-29-norwich-city-vs-charlton-athletic",
       "2026-12-29-swansea-city-vs-queens-park-rangers",
-      "2026-12-29-wrexham-vs-blackburn-rovers",
       "2027-01-01-birmingham-city-vs-portsmouth",
       "2027-01-01-wrexham-vs-bolton-wanderers",
       "2027-01-16-blackburn-rovers-vs-west-bromwich-albion",
@@ -73,7 +73,6 @@
       "2027-01-16-preston-north-end-vs-wrexham",
       "2027-01-16-queens-park-rangers-vs-birmingham-city",
       "2027-01-30-west-ham-united-vs-blackburn-rovers",
-      "2027-02-05-bristol-city-vs-middlesbrough",
       "2027-02-06-watford-vs-sheffield-united"
     ],
     "unpublished_stems": [],
