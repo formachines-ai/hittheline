@@ -44,7 +44,7 @@
 - [/championship/corners-by-half/](https://hittheline.com/championship/corners-by-half/): Championship corners by half: first and second half, every team against every line.
 - [/championship/corners/](https://hittheline.com/championship/corners/): Championship corners: every team against every line.
 - [/championship/goals/](https://hittheline.com/championship/goals/): Championship total goals: every team against every line.
-- [/championship/numbers-vs-outcome/](https://hittheline.com/championship/numbers-vs-outcome/): Championship numbers vs outcome: pre-match claims on corners, cards and goals and whether they held, misses included.
+- [/championship/numbers-vs-outcome/](https://hittheline.com/championship/numbers-vs-outcome/): Championship numbers vs outcome: pre-match claims on corners, cards and goals and whether they landed, misses included.
 - [/championship/streaks/](https://hittheline.com/championship/streaks/): Championship current runs over or under a line.
 - [/how-we-count/](https://hittheline.com/how-we-count/): How We Count league hub with links to every summary and the streaks page.
 - [/la-liga/](https://hittheline.com/la-liga/): La Liga league hub with links to every summary and the streaks page.
@@ -72,7 +72,7 @@
 - [/ligue-2/corners-by-half/](https://hittheline.com/ligue-2/corners-by-half/): Ligue 2 corners by half: first and second half, every team against every line.
 - [/ligue-2/corners/](https://hittheline.com/ligue-2/corners/): Ligue 2 corners: every team against every line.
 - [/ligue-2/goals/](https://hittheline.com/ligue-2/goals/): Ligue 2 total goals: every team against every line.
-- [/ligue-2/numbers-vs-outcome/](https://hittheline.com/ligue-2/numbers-vs-outcome/): Ligue 2 numbers vs outcome: pre-match claims on corners, cards and goals and whether they held, misses included.
+- [/ligue-2/numbers-vs-outcome/](https://hittheline.com/ligue-2/numbers-vs-outcome/): Ligue 2 numbers vs outcome: pre-match claims on corners, cards and goals and whether they landed, misses included.
 - [/ligue-2/streaks/](https://hittheline.com/ligue-2/streaks/): Ligue 2 current runs over or under a line.
 - [/premier-league/](https://hittheline.com/premier-league/): Premier League league hub with links to every summary and the streaks page.
 - [/premier-league/btts/](https://hittheline.com/premier-league/btts/): Premier League both teams to score: every team against every line.
@@ -90,7 +90,7 @@
 - [/primeira-liga/corners-by-half/](https://hittheline.com/primeira-liga/corners-by-half/): Primeira Liga corners by half: first and second half, every team against every line.
 - [/primeira-liga/corners/](https://hittheline.com/primeira-liga/corners/): Primeira Liga corners: every team against every line.
 - [/primeira-liga/goals/](https://hittheline.com/primeira-liga/goals/): Primeira Liga total goals: every team against every line.
-- [/primeira-liga/numbers-vs-outcome/](https://hittheline.com/primeira-liga/numbers-vs-outcome/): Primeira Liga numbers vs outcome: pre-match claims on corners, cards and goals and whether they held, misses included.
+- [/primeira-liga/numbers-vs-outcome/](https://hittheline.com/primeira-liga/numbers-vs-outcome/): Primeira Liga numbers vs outcome: pre-match claims on corners, cards and goals and whether they landed, misses included.
 - [/primeira-liga/streaks/](https://hittheline.com/primeira-liga/streaks/): Primeira Liga current runs over or under a line.
 - [/serie-a/](https://hittheline.com/serie-a/): Serie A league hub with links to every summary and the streaks page.
 - [/serie-a/btts/](https://hittheline.com/serie-a/btts/): Serie A both teams to score: every team against every line.
