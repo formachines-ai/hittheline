@@ -230,6 +230,8 @@
 - [/primeira-liga/match/2026-12-20-cd-nacional-vs-moreirense-fc/](https://hittheline.com/primeira-liga/match/2026-12-20-cd-nacional-vs-moreirense-fc/): Match preview.
 - [/primeira-liga/match/2026-12-20-estrela-amadora-vs-cs-maritimo/](https://hittheline.com/primeira-liga/match/2026-12-20-estrela-amadora-vs-cs-maritimo/): Match preview.
 - [/primeira-liga/match/2026-12-20-santa-clara-vs-vitoria-guimaraes/](https://hittheline.com/primeira-liga/match/2026-12-20-santa-clara-vs-vitoria-guimaraes/): Match preview.
+- [/primeira-liga/match/2026-12-21-famalicao-vs-porto/](https://hittheline.com/primeira-liga/match/2026-12-21-famalicao-vs-porto/): Match preview.
+- [/primeira-liga/match/2026-12-21-rio-ave-fc-vs-benfica/](https://hittheline.com/primeira-liga/match/2026-12-21-rio-ave-fc-vs-benfica/): Match preview.
 - [/championship/form/](https://hittheline.com/championship/form/): Championship form guide: last 6 games, points and form by line, overall, home and away.
 - [/primeira-liga/form/](https://hittheline.com/primeira-liga/form/): Liga Portugal form guide: last 6 games, points and form by line, overall, home and away.
 - [/ligue-2/form/](https://hittheline.com/ligue-2/form/): Ligue 2 form guide: last 6 games, points and form by line, overall, home and away.
