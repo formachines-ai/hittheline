@@ -8,6 +8,7 @@
 - League summaries: `/<league>/corners/`, `/<league>/cards/`, `/<league>/goals/`, `/<league>/btts/`. Every team against every line.
 - Streaks: `/<league>/streaks/`. Current runs over or under a line.
 - Rounds: `/<league>/round/<n>/`. Per matchweek: every match with score, corners, cards, goals, BTTS and key lines over; runs of 4+ started and ended; matches with most corners and cards. `/<league>/round/` points to the latest.
+- For journalists: [/for-journalists/](https://hittheline.com/for-journalists/): the rarest current runs in each open league, one dated sentence each, linked to the team page.
 
 ## League pages
 
