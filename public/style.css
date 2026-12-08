@@ -447,6 +447,7 @@ footer.site .note{color:inherit}
 .crest-s{width:24px;height:24px}
 .crest-m{width:40px;height:40px}
 .crest-l{width:64px;height:64px}
+.crest-h{width:32px;height:32px}
 .runs.trends{counter-reset:none}
 .runs.trends li{grid-template-columns:auto 1fr auto}
 .runs.trends .what span{overflow-wrap:anywhere}
