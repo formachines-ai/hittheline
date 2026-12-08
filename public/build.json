@@ -1,7 +1,7 @@
 {
   "data_date": "2026-12-07",
-  "built_at": "2026-12-08T12:48:19Z",
-  "source_commit": "809aa1f07256d625ba47484a3ff3bf1bb8db2c7d",
+  "built_at": "2026-12-08T13:28:08Z",
+  "source_commit": "aab90e5138e80a75f7f6bf06658bf0aa1e1baff4",
   "leagues": [
     "2-bundesliga",
     "belgian-pro-league",
@@ -15,7 +15,6 @@
     "serie-a"
   ],
   "stale_previews": [
-    "2026-12-18-west-bromwich-albion-vs-sheffield-united",
     "2026-12-19-birmingham-city-vs-west-ham-united",
     "2026-12-19-bristol-city-vs-cardiff-city",
     "2026-12-19-middlesbrough-vs-portsmouth",
@@ -56,12 +55,13 @@
   ],
   "reviews": {
     "from_draft": 191,
-    "from_snapshot": 15,
+    "from_snapshot": 16,
     "unpublished": 0,
     "snapshot_stems": [
       "2026-12-06-estrela-amadora-vs-gil-vicente",
       "2026-12-06-rio-ave-fc-vs-casa-pia",
       "2026-12-07-alverca-vs-moreirense-fc",
+      "2026-12-18-west-bromwich-albion-vs-sheffield-united",
       "2026-12-29-middlesbrough-vs-bolton-wanderers",
       "2026-12-29-norwich-city-vs-charlton-athletic",
       "2026-12-29-swansea-city-vs-queens-park-rangers",
@@ -77,7 +77,7 @@
     ],
     "unpublished_stems": [],
     "snapshot_store": {
-      "count": 206,
+      "count": 207,
       "stems": [
         "2026-11-21-bolton-wanderers-vs-portsmouth",
         "2026-11-21-lincoln-city-vs-wrexham",
@@ -167,6 +167,7 @@
         "2026-12-12-wolverhampton-wanderers-vs-millwall",
         "2026-12-13-casa-pia-vs-cd-nacional",
         "2026-12-13-lincoln-city-vs-norwich-city",
+        "2026-12-13-moreirense-fc-vs-famalicao",
         "2026-12-13-porto-vs-estrela-amadora",
         "2026-12-14-benfica-vs-sporting-braga",
         "2026-12-14-sochaux-vs-montpellier",
