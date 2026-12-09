@@ -1,7 +1,7 @@
 {
   "data_date": "2026-12-08",
-  "built_at": "2026-12-09T18:48:19Z",
-  "source_commit": "0d310cfe1484d0887a62313f7915567d05ef316e",
+  "built_at": "2026-12-09T18:53:16Z",
+  "source_commit": "70d90df0c52c3c944492b6982d81d35dc701833f",
   "leagues": [
     "2-bundesliga",
     "belgian-pro-league",
@@ -78,14 +78,17 @@
     "2027-02-13-wrexham-vs-west-ham-united"
   ],
   "reviews": {
-    "from_draft": 184,
-    "from_snapshot": 22,
+    "from_draft": 181,
+    "from_snapshot": 25,
     "unpublished": 1,
     "snapshot_stems": [
       "2026-12-06-estrela-amadora-vs-gil-vicente",
       "2026-12-06-rio-ave-fc-vs-casa-pia",
       "2026-12-07-alverca-vs-moreirense-fc",
       "2026-12-07-rodez-vs-reims",
+      "2026-12-08-queens-park-rangers-vs-wolverhampton-wanderers",
+      "2026-12-08-swansea-city-vs-bolton-wanderers",
+      "2026-12-08-wrexham-vs-charlton-athletic",
       "2026-12-09-lincoln-city-vs-stoke-city",
       "2026-12-12-portsmouth-vs-birmingham-city",
       "2026-12-12-preston-north-end-vs-middlesbrough",
