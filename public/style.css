@@ -82,7 +82,7 @@ nav.leagues ul{list-style:none;margin:0;padding:3px;display:flex;flex-wrap:nowra
 nav.leagues li{flex:none;scroll-snap-align:start}
 /* current league first, so it is in view without JS */
 nav.leagues li:has(>a[aria-current]){order:-1}
-nav.leagues a{display:flex;align-items:center;justify-content:center;min-height:38px;padding:0 var(--s3);white-space:nowrap;border-radius:9px;color:var(--navy-ink);font-weight:700;font-size:var(--fs-s);text-decoration:none;text-align:center;line-height:1.1}
+nav.leagues a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 var(--s3);white-space:nowrap;border-radius:9px;color:var(--navy-ink);font-weight:700;font-size:var(--fs-s);text-decoration:none;text-align:center;line-height:1.1}
 nav.leagues a:hover{color:#fff}
 nav.leagues a:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
 nav.leagues a[aria-current]{background:var(--on-navy);color:var(--navy)}
@@ -365,7 +365,7 @@ header.site .wrap{padding-top:12px}
 .brand{color:var(--ink);font-size:1.5rem}
 .brand::before{background:radial-gradient(circle at 50% 42%,#fff 0 5px,transparent 5.5px),linear-gradient(#fff,#fff) 50% 70%/18px 2px no-repeat,var(--navy);box-shadow:none}
 nav.leagues ul{background:var(--chip)}
-nav.leagues a{color:var(--muted);font-size:.9375rem}
+nav.leagues a{color:var(--muted);font-size:1rem}
 nav.leagues a:hover{color:var(--ink)}
 nav.leagues a[aria-current]{background:#fff;color:var(--navy);box-shadow:0 1px 2px rgba(0,0,0,.14)}
 nav.leagues{background:#fff;border-bottom:1px solid var(--line)}
