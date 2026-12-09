@@ -1,7 +1,7 @@
 {
   "data_date": "2026-12-08",
-  "built_at": "2026-12-09T13:03:21Z",
-  "source_commit": "737cf537ee2c55f05bd47852ca7dc070423194fd",
+  "built_at": "2026-12-09T13:28:22Z",
+  "source_commit": "105601b95fb6dd7a0884a51f7fd9407216cd3ebd",
   "leagues": [
     "2-bundesliga",
     "belgian-pro-league",
@@ -15,15 +15,7 @@
     "serie-a"
   ],
   "stale_previews": [
-    "2026-12-09-lincoln-city-vs-stoke-city",
-    "2026-12-11-bolton-wanderers-vs-wrexham",
-    "2026-12-12-blackburn-rovers-vs-derby-county",
-    "2026-12-12-cardiff-city-vs-southampton",
-    "2026-12-12-portsmouth-vs-birmingham-city",
-    "2026-12-12-preston-north-end-vs-middlesbrough",
     "2026-12-12-queens-park-rangers-vs-watford",
-    "2026-12-12-west-ham-united-vs-bristol-city",
-    "2026-12-12-wolverhampton-wanderers-vs-millwall",
     "2026-12-19-birmingham-city-vs-west-ham-united",
     "2026-12-19-bristol-city-vs-cardiff-city",
     "2026-12-26-bolton-wanderers-vs-burnley",
@@ -89,14 +81,19 @@
     "2027-02-13-wrexham-vs-west-ham-united"
   ],
   "reviews": {
-    "from_draft": 190,
-    "from_snapshot": 17,
+    "from_draft": 185,
+    "from_snapshot": 22,
     "unpublished": 0,
     "snapshot_stems": [
       "2026-12-06-estrela-amadora-vs-gil-vicente",
       "2026-12-06-rio-ave-fc-vs-casa-pia",
       "2026-12-07-alverca-vs-moreirense-fc",
       "2026-12-07-rodez-vs-reims",
+      "2026-12-09-lincoln-city-vs-stoke-city",
+      "2026-12-12-portsmouth-vs-birmingham-city",
+      "2026-12-12-preston-north-end-vs-middlesbrough",
+      "2026-12-12-west-ham-united-vs-bristol-city",
+      "2026-12-12-wolverhampton-wanderers-vs-millwall",
       "2026-12-18-west-bromwich-albion-vs-sheffield-united",
       "2026-12-29-middlesbrough-vs-bolton-wanderers",
       "2026-12-29-norwich-city-vs-charlton-athletic",
