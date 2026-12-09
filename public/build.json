@@ -1,7 +1,7 @@
 {
   "data_date": "2026-12-08",
-  "built_at": "2026-12-09T13:28:22Z",
-  "source_commit": "105601b95fb6dd7a0884a51f7fd9407216cd3ebd",
+  "built_at": "2026-12-09T14:23:17Z",
+  "source_commit": "e9ba12ee037cf7930c4fdf80a0ab99254d3061c2",
   "leagues": [
     "2-bundesliga",
     "belgian-pro-league",
@@ -15,9 +15,6 @@
     "serie-a"
   ],
   "stale_previews": [
-    "2026-12-12-queens-park-rangers-vs-watford",
-    "2026-12-19-birmingham-city-vs-west-ham-united",
-    "2026-12-19-bristol-city-vs-cardiff-city",
     "2026-12-26-bolton-wanderers-vs-burnley",
     "2026-12-26-cardiff-city-vs-millwall",
     "2026-12-26-portsmouth-vs-watford",
@@ -81,9 +78,9 @@
     "2027-02-13-wrexham-vs-west-ham-united"
   ],
   "reviews": {
-    "from_draft": 185,
-    "from_snapshot": 22,
-    "unpublished": 0,
+    "from_draft": 182,
+    "from_snapshot": 24,
+    "unpublished": 1,
     "snapshot_stems": [
       "2026-12-06-estrela-amadora-vs-gil-vicente",
       "2026-12-06-rio-ave-fc-vs-casa-pia",
@@ -95,6 +92,8 @@
       "2026-12-12-west-ham-united-vs-bristol-city",
       "2026-12-12-wolverhampton-wanderers-vs-millwall",
       "2026-12-18-west-bromwich-albion-vs-sheffield-united",
+      "2026-12-19-birmingham-city-vs-west-ham-united",
+      "2026-12-19-bristol-city-vs-cardiff-city",
       "2026-12-29-middlesbrough-vs-bolton-wanderers",
       "2026-12-29-norwich-city-vs-charlton-athletic",
       "2026-12-29-swansea-city-vs-queens-park-rangers",
@@ -108,7 +107,9 @@
       "2027-01-30-west-ham-united-vs-blackburn-rovers",
       "2027-02-06-watford-vs-sheffield-united"
     ],
-    "unpublished_stems": [],
+    "unpublished_stems": [
+      "2026-12-12-queens-park-rangers-vs-watford"
+    ],
     "snapshot_store": {
       "count": 207,
       "stems": [
