@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Feedback panel — design mock</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/style.css">
+<style>
+/* T-0674: feedback panel mock. Uses only the tokens of /style.css; moves into style.css after the owner's «yes».
+   Spec: design/feedback-panel.md. No JS, no cookies, no third-party assets. */
+.mock-note{background:var(--chip);border-radius:var(--r-m);padding:var(--s3) var(--s4);margin:var(--s4) 0;font-size:var(--fs-m)}
+.mock-state{margin:var(--s6) 0 var(--s2);font-family:var(--head);font-size:var(--fs-l);color:var(--muted)}
+.mock-state b{color:var(--ink)}
+.fb{background:var(--card);border:1px solid var(--line-strong);border-radius:var(--r-m);margin:var(--s3) 0;max-width:100%;box-sizing:border-box}
+.fb>summary{list-style:none;cursor:pointer;min-height:var(--tap);display:flex;align-items:center;gap:var(--s2);
+  padding:0 var(--s4);font-weight:600;font-size:var(--fs-m);color:var(--navy)}
+.fb>summary::-webkit-details-marker{display:none}
+.fb>summary::before{content:"";width:18px;height:18px;flex:none;background:currentColor;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 4h16v12H8l-4 4z' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 4h16v12H8l-4 4z' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.fb>summary::after{content:"+";margin-left:auto;font-size:var(--fs-l);line-height:1}
+.fb[open]>summary::after{content:"−"}
+.fb>summary:focus-visible,.fb input:focus-visible,.fb textarea:focus-visible,.fb button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.fb form,.fb.fb-msg{padding:0 var(--s4) var(--s4)}
+.fb fieldset{border:0;margin:0 0 var(--s4);padding:0;min-width:0}
+.fb legend{font-weight:600;font-size:var(--fs-m);margin-bottom:var(--s2);padding:0}
+.fb-choices{display:flex;flex-wrap:wrap;gap:var(--s2)}
+.fb-choice{position:relative}
+.fb-choice input{position:absolute;opacity:0;width:1px;height:1px}
+.fb-choice span{display:inline-flex;align-items:center;gap:var(--s1);min-height:var(--tap);min-width:var(--tap);box-sizing:border-box;
+  padding:0 var(--s4);border:1px solid var(--line-strong);border-radius:var(--r-s);background:var(--surface);font-size:var(--fs-m);cursor:pointer}
+.fb-choice input:checked+span{background:var(--navy);border-color:var(--navy);color:var(--on-navy);font-weight:600}
+.fb-choice input:checked+span::before{content:"✓"}
+.fb-choice input:focus-visible+span{outline:3px solid var(--focus);outline-offset:2px}
+.fb label.fb-field{display:block;font-weight:600;font-size:var(--fs-m);margin-bottom:var(--s1)}
+.fb .fb-opt{font-weight:400;color:var(--muted)}
+.fb .fb-hint{display:block;font-weight:400;font-size:var(--fs-m);color:var(--muted)}
+.fb textarea,.fb input[type=email]{display:block;width:100%;box-sizing:border-box;min-height:var(--tap);margin:0 0 var(--s4);
+  padding:var(--s2) var(--s3);font:inherit;font-size:var(--fs-m);color:var(--ink);background:var(--card);
+  border:1px solid var(--line-strong);border-radius:var(--r-s)}
+.fb textarea{min-height:6rem;resize:vertical}
+.fb button{min-height:var(--tap);padding:0 var(--s5);font:inherit;font-size:var(--fs-m);font-weight:600;
+  background:var(--navy);color:var(--on-navy);border:0;border-radius:var(--r-s);cursor:pointer}
+.fb-hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.fb-msg p{margin:0 0 var(--s2);font-size:var(--fs-m)}
+.fb-msg .fb-title{font-weight:600;display:flex;gap:var(--s2);align-items:center}
+.fb-ok .fb-title{color:var(--over)}
+.fb-err{border-color:var(--under)}
+.fb-err .fb-title{color:var(--under)}
+.fb-ok .fb-title::before{content:"✓"}
+.fb-err .fb-title::before{content:"!";display:inline-flex;align-items:center;justify-content:center;width:1.25em;height:1.25em;
+  border-radius:50%;background:var(--under);color:#fff;font-size:.875em}
+.fb-small{font-size:var(--fs-m);color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap"><a class="brand" href="/">Hit the Line</a></div></header>
+<main class="wrap">
+<h1>Feedback panel — design mock</h1>
+<p class="mock-note">A preview of the feedback panel for approval. It is not on any page yet, and the forms below do not send anything.</p>
+
+<h2>A — Panel at the foot of every page</h2>
+
+<p class="mock-state"><b>A1</b> · collapsed</p>
+<details class="fb">
+<summary>Feedback</summary>
+<form method="post" action="/feedback">
+<p class="fb-small">Open the panel to see the questions.</p>
+</form>
+</details>
+
+<p class="mock-state"><b>A2</b> · open</p>
+<details class="fb" open>
+<summary>Feedback</summary>
+<form method="post" action="/feedback" accept-charset="utf-8">
+<input type="hidden" name="page" value="/championship/leeds/corners-over-9-5/">
+<input type="hidden" name="kind" value="page">
+<div class="fb-hp" aria-hidden="true"><label for="fb-a-website">Leave this empty</label>
+<input type="text" id="fb-a-website" name="website" value="" tabindex="-1" autocomplete="off"></div>
+<fieldset>
+<legend>Did this page answer your question?</legend>
+<div class="fb-choices">
+<label class="fb-choice"><input type="radio" name="answered" value="yes"><span>Yes</span></label>
+<label class="fb-choice"><input type="radio" name="answered" value="no"><span>No</span></label>
+</div>
+</fieldset>
+<label class="fb-field" for="fb-a-text">What would you add or change? <span class="fb-opt">(optional)</span></label>
+<textarea id="fb-a-text" name="text" maxlength="2000" rows="4"></textarea>
+<label class="fb-field" for="fb-a-email">Email <span class="fb-opt">(optional)</span>
+<span class="fb-hint">Only if you want a reply.</span></label>
+<input type="email" id="fb-a-email" name="email" autocomplete="email" inputmode="email" maxlength="200">
+<button type="submit">Send</button>
+</form>
+</details>
+
+<p class="mock-state"><b>A3</b> · thank you (after Send)</p>
+<div class="fb fb-msg fb-ok" role="status">
+<p class="fb-title" style="padding-top:var(--s4)">Thank you — your answer has been sent.</p>
+<p class="fb-small">We read every reply. If you left an email, we will write back.</p>
+</div>
+
+<p class="mock-state"><b>A4</b> · error (not sent)</p>
+<div class="fb fb-msg fb-err" role="alert">
+<p class="fb-title" style="padding-top:var(--s4)">Sorry, your answer was not sent.</p>
+<p class="fb-small">Please try again in a minute. Your text is kept below.</p>
+<form method="post" action="/feedback" accept-charset="utf-8" style="padding:0">
+<input type="hidden" name="page" value="/championship/leeds/corners-over-9-5/">
+<input type="hidden" name="kind" value="page">
+<div class="fb-hp" aria-hidden="true"><label for="fb-e-website">Leave this empty</label>
+<input type="text" id="fb-e-website" name="website" value="" tabindex="-1" autocomplete="off"></div>
+<input type="hidden" name="answered" value="no">
+<label class="fb-field" for="fb-e-text">What would you add or change? <span class="fb-opt">(optional)</span></label>
+<textarea id="fb-e-text" name="text" maxlength="2000" rows="3">Show the last 20 matches as well.</textarea>
+<label class="fb-field" for="fb-e-email">Email <span class="fb-opt">(optional)</span>
+<span class="fb-hint">Only if you want a reply.</span></label>
+<input type="email" id="fb-e-email" name="email" autocomplete="email" inputmode="email" maxlength="200">
+<button type="submit">Try again</button>
+</form>
+</div>
+
+<h2>B — Question on entry pages</h2>
+
+<p class="mock-state"><b>B1</b> · one question, open by default</p>
+<div class="fb">
+<form method="post" action="/feedback" accept-charset="utf-8" style="padding-top:var(--s4)">
+<input type="hidden" name="page" value="/championship/corners/">
+<input type="hidden" name="kind" value="looking-for">
+<div class="fb-hp" aria-hidden="true"><label for="fb-b-website">Leave this empty</label>
+<input type="text" id="fb-b-website" name="website" value="" tabindex="-1" autocomplete="off"></div>
+<fieldset>
+<legend>What were you looking for?</legend>
+<div class="fb-choices">
+<label class="fb-choice"><input type="radio" name="looking_for" value="corners"><span>Corners</span></label>
+<label class="fb-choice"><input type="radio" name="looking_for" value="cards"><span>Cards</span></label>
+<label class="fb-choice"><input type="radio" name="looking_for" value="btts"><span>BTTS</span></label>
+<label class="fb-choice"><input type="radio" name="looking_for" value="match-preview"><span>Match preview</span></label>
+<label class="fb-choice"><input type="radio" name="looking_for" value="other"><span>Other</span></label>
+</div>
+</fieldset>
+<button type="submit">Send</button>
+</form>
+</div>
+<p class="mock-state"><b>B2</b> · after Send: the same thank-you as A3; on failure the same error as A4.</p>
+</main>
+<footer class="site"><div class="wrap"><p class="brand">Hit the Line</p><p>Design mock, not linked from the site.</p></div></footer>
+</body></html>
