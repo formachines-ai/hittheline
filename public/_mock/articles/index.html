@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Path to articles — design mock</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/style.css">
+<style>
+/* T-0685: path to articles mock. Uses only the tokens of /style.css; moves into style.css after the owner's «yes».
+   Spec: docs/articles-path-spec.md. No JS, no cookies, no third-party assets. Sample titles and first lines are placeholders. */
+.mock-note{background:var(--chip);border-radius:var(--r-m);padding:var(--s3) var(--s4);margin:var(--s4) 0;font-size:var(--fs-m)}
+.mock-step{margin:var(--s6) 0 var(--s2);font-family:var(--head);font-size:var(--fs-l);color:var(--muted)}
+.mock-step b{color:var(--ink)}
+.mock-frame{border:2px dashed var(--line-strong);border-radius:var(--r-m);padding:var(--s3);margin:0 0 var(--s4);overflow:hidden}
+/* (3) menu item: first item of the league bar, kept apart by a divider and an icon */
+.nav-articles a{font-weight:700;display:inline-flex;align-items:center;gap:var(--s1);min-height:var(--tap)}
+.nav-articles a::before{content:"";width:16px;height:16px;flex:none;background:currentColor;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 3h10l4 4v14H5z M9 11h6 M9 15h6' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 3h10l4 4v14H5z M9 11h6 M9 15h6' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.nav-articles{border-right:1px solid currentColor;padding-right:var(--s2);margin-right:var(--s1)}
+/* (2) labels: text + shape, never colour alone. Preview = outlined, arrow ahead; Review = filled, tick */
+.lbl{display:inline-flex;align-items:center;gap:4px;font-size:var(--fs-m);font-weight:700;letter-spacing:.02em;
+  text-transform:uppercase;line-height:1;padding:4px 8px;border-radius:var(--r-s);white-space:nowrap;vertical-align:middle}
+.lbl-preview{border:2px solid var(--navy);color:var(--navy);background:var(--surface)}
+.lbl-preview::before{content:"→"}
+.lbl-review{border:2px solid var(--navy);background:var(--navy);color:var(--on-navy)}
+.lbl-review::before{content:"✓"}
+/* (1) blocks on home and league hubs */
+.art-block{margin:var(--s4) 0}
+.art-block h2{display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--s2);justify-content:space-between}
+.art-block h2 a{font-size:var(--fs-m);font-family:var(--font);font-weight:600}
+.art-list{list-style:none;margin:0;padding:0;display:grid;gap:var(--s3)}
+@media (min-width:720px){.art-list{grid-template-columns:repeat(2,1fr)}}
+.art{background:var(--card);border:1px solid var(--line-strong);border-radius:var(--r-m);padding:var(--s3) var(--s4)}
+.art a.art-t{display:block;font-weight:700;font-size:var(--fs-m);min-height:var(--tap);padding-top:var(--s2);box-sizing:border-box}
+.art p{margin:var(--s1) 0 0;font-size:var(--fs-m)}
+.art .meta{display:flex;flex-wrap:wrap;gap:var(--s2);align-items:center;color:var(--muted);font-size:var(--fs-m)}
+.art .score{font-family:var(--num);font-weight:700;color:var(--ink)}
+/* (2) match rows with a label */
+.fx{list-style:none;margin:0;padding:0}
+.fx li{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s2);border-bottom:1px solid var(--line);min-height:var(--tap);padding:var(--s1) 0;font-size:var(--fs-m)}
+.fx li a{min-height:var(--tap);display:inline-flex;align-items:center}
+.fx .when{color:var(--muted);min-width:4.5em}
+/* (4) list page */
+.lp-filter{display:flex;flex-wrap:wrap;gap:var(--s2);margin:var(--s3) 0}
+.lp-filter a{display:inline-flex;align-items:center;min-height:var(--tap);padding:0 var(--s4);border:1px solid var(--line-strong);border-radius:var(--r-s);background:var(--surface)}
+.lp-filter a[aria-current]{background:var(--navy);color:var(--on-navy);border-color:var(--navy);font-weight:700}
+.lp-day{font-size:var(--fs-m);margin:var(--s4) 0 var(--s2);color:var(--muted)}
+main a{display:inline-flex;align-items:center;min-height:var(--tap)}
+.art a.art-t{display:block}
+.mock-frame .leagues li a{min-height:var(--tap);display:inline-flex;align-items:center}
+code{font-size:1rem}
+a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+</style></head><body>
+<header class="site"><div class="wrap"><a class="brand" href="/">Hit the Line</a><p class="tagline">Football trends, backed by numbers.</p></div></header>
+<nav class="leagues" aria-label="Leagues"><div class="wrap"><ul>
+<li class="nav-articles"><a href="#list-page">Previews &amp; reviews</a></li>
+<li><a href="/championship/">Championship</a></li><li><a href="/primeira-liga/">Liga Portugal</a></li><li><a href="/ligue-2/">Ligue 2</a></li><li><a href="/premier-league/">Premier League</a></li><li><a href="/la-liga/">La Liga</a></li></ul></div></nav>
+<main id="main" class="wrap">
+<h1>Path to articles — mock for the owner</h1>
+<p class="mock-note">Design mock (T-0685), not a live page: noindex, not in the sitemap, linked from nowhere. It shows five elements: <b>1</b> the “Match previews” and “Latest reviews” blocks on the home page and league hubs, <b>2</b> the Preview / Review label on match links, <b>3</b> the “Previews &amp; reviews” menu item (top bar above), <b>4</b> the list page, <b>5</b> the archive renamed to “Match reviews” at the same address. Titles and first lines are placeholders. No live page changes until your yes. Spec: <code>docs/articles-path-spec.md</code>.</p>
+
+<p class="mock-step"><b>3 · Menu item</b> — first in the league bar, with a page icon and a divider</p>
+<div class="mock-frame"><nav class="leagues" aria-label="Menu sample"><ul>
+<li class="nav-articles"><a href="#list-page">Previews &amp; reviews</a></li><li><a href="/championship/">Championship</a></li><li><a href="/primeira-liga/">Liga Portugal</a></li></ul></nav></div>
+
+<p class="mock-step"><b>1 · Blocks on the home page and league hubs</b> — under the opening answer, previews first</p>
+<div class="mock-frame">
+<section class="art-block" aria-labelledby="pv-h"><h2 id="pv-h">Match previews <a href="#list-page">All previews &amp; reviews</a></h2>
+<p class="meta">Matches in the next 5 days that have a preview.</p>
+<ul class="art-list">
+<li class="art"><div class="meta"><span class="lbl lbl-preview">Preview</span><span>Sat 12 Dec · Championship</span></div>
+<a class="art-t" href="/championship/match/2026-12-12-cardiff-city-vs-southampton/">Cardiff City vs Southampton: corners at home</a>
+<p>Placeholder first line: what the preview says about corners and cards for both sides.</p></li>
+<li class="art"><div class="meta"><span class="lbl lbl-preview">Preview</span><span>Sat 12 Dec · Championship</span></div>
+<a class="art-t" href="/championship/match/2026-12-12-wolverhampton-wanderers-vs-millwall/">Wolverhampton Wanderers vs Millwall: cards on the line</a>
+<p>Placeholder first line: the runs that are on the line in this match.</p></li>
+<li class="art"><div class="meta"><span class="lbl lbl-preview">Preview</span><span>Sun 13 Dec · Liga Portugal</span></div>
+<a class="art-t" href="/primeira-liga/match/2026-12-13-porto-vs-estrela-amadora/">Porto vs Estrela Amadora: goals or not?</a>
+<p>Placeholder first line: how often both teams have scored in these sides’ recent games.</p></li>
+</ul></section>
+<section class="art-block" aria-labelledby="rv-h"><h2 id="rv-h">Latest reviews <a href="/championship/archive/">Match reviews</a></h2>
+<ul class="art-list">
+<li class="art"><div class="meta"><span class="lbl lbl-review">Review</span><span>Tue 8 Dec · Championship</span></div>
+<a class="art-t" href="/championship/match/2026-12-08-millwall-vs-sheffield-united/">Millwall <span class="score">2–2</span> Sheffield United: what the numbers said</a>
+<p>Thirteen corners and goals at both ends; placeholder for the rest of the review’s first line.</p></li>
+<li class="art"><div class="meta"><span class="lbl lbl-review">Review</span><span>Sat 5 Dec · Championship</span></div>
+<a class="art-t" href="/championship/match/2026-12-05-bristol-city-vs-swansea-city/">Bristol City <span class="score">2–4</span> Swansea City: what the numbers said</a>
+<p>Six goals and eleven corners; placeholder for the rest of the review’s first line.</p></li>
+<li class="art"><div class="meta"><span class="lbl lbl-review">Review</span><span>Sat 5 Dec · Ligue 2</span></div>
+<a class="art-t" href="#list-page">Home side <span class="score">0–0</span> Away side: both runs end</a>
+<p>No goals for the first time in nine matches at home; both teams to score ends at six.</p></li>
+</ul></section>
+</div>
+
+<p class="mock-step"><b>2 · Labels on match links</b> — fixture lists, round pages, team pages; only where an article exists</p>
+<div class="mock-frame"><ul class="fx">
+<li><span class="when">Sat 12 Dec</span><a href="/championship/match/2026-12-12-cardiff-city-vs-southampton/">Cardiff City vs Southampton</a><span class="lbl lbl-preview">Preview</span></li>
+<li><span class="when">Sat 12 Dec</span><a href="/championship/match/2026-12-12-queens-park-rangers-vs-watford/">Queens Park Rangers vs Watford</a></li>
+<li><span class="when">Tue 8 Dec</span><a href="/championship/match/2026-12-08-millwall-vs-sheffield-united/">Millwall 2–2 Sheffield United</a><span class="lbl lbl-review">Review</span></li>
+</ul>
+<p class="meta">Row 2 has no article: it keeps its link and gets no label. Label = text + shape (outlined with “→” vs filled with “✓”), readable without colour.</p></div>
+
+<p class="mock-step"><b>4 · List page</b> — new URL <code>/previews-and-reviews/</code>, indexable leagues only</p>
+<div class="mock-frame" id="list-page">
+<h2>Match previews and reviews</h2>
+<p>Every match preview and review on Hit the Line, newest first, for the Championship, Liga Portugal, Ligue 2 and the Premier League. Data as of 9 Dec 2026.</p>
+<nav class="lp-filter" aria-label="Show"><a href="#list-page" aria-current="page">All</a><a href="#lp-pv">Previews</a><a href="#lp-rv">Reviews</a></nav>
+<h3 id="lp-pv">Upcoming — previews</h3>
+<p class="lp-day">Saturday 12 December</p>
+<ul class="fx">
+<li><a href="/championship/match/2026-12-12-cardiff-city-vs-southampton/">Cardiff City vs Southampton</a><span class="lbl lbl-preview">Preview</span><span class="when">Championship</span></li>
+<li><a href="/championship/match/2026-12-12-wolverhampton-wanderers-vs-millwall/">Wolverhampton Wanderers vs Millwall</a><span class="lbl lbl-preview">Preview</span><span class="when">Championship</span></li>
+<li><a href="/premier-league/match/2026-12-12-liverpool-vs-leeds-united/">Liverpool vs Leeds United</a><span class="lbl lbl-preview">Preview</span><span class="when">Premier League</span></li>
+</ul>
+<p class="lp-day">Sunday 13 December</p>
+<ul class="fx">
+<li><a href="/primeira-liga/match/2026-12-13-porto-vs-estrela-amadora/">Porto vs Estrela Amadora</a><span class="lbl lbl-preview">Preview</span><span class="when">Liga Portugal</span></li>
+</ul>
+<h3 id="lp-rv">Played — reviews</h3>
+<p class="lp-day">Tuesday 8 December</p>
+<ul class="fx">
+<li><a href="/championship/match/2026-12-08-millwall-vs-sheffield-united/">Millwall 2–2 Sheffield United</a><span class="lbl lbl-review">Review</span><span class="when">Championship</span></li>
+</ul>
+<p class="lp-day">Saturday 5 December</p>
+<ul class="fx">
+<li><a href="/championship/match/2026-12-05-bristol-city-vs-swansea-city/">Bristol City 2–4 Swansea City</a><span class="lbl lbl-review">Review</span><span class="when">Championship</span></li>
+</ul>
+<p class="meta">A list page holds up to 60 articles; older ones go to page 2 (<code>/previews-and-reviews/page/2/</code>).</p>
+</div>
+
+<p class="mock-step"><b>5 · Archive name</b> — same URL <code>/championship/archive/</code></p>
+<div class="mock-frame"><p><s>What the numbers said and what happened</s> → <b>Match reviews</b><br>Link text on the hub: “<a href="/championship/archive/">Match reviews</a> — what the numbers said and what happened”.</p></div>
+</main>
+</body></html>
