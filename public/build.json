@@ -1,7 +1,7 @@
 {
   "data_date": "2026-12-09",
-  "built_at": "2026-12-10T17:23:20Z",
-  "source_commit": "86aa5bad1d475cce5916ca295ee4ddf83504f2f0",
+  "built_at": "2026-12-10T18:03:22Z",
+  "source_commit": "34cdca697921ae95a378e1fcd73be135b24f0908",
   "leagues": [
     "2-bundesliga",
     "belgian-pro-league",
@@ -14,18 +14,10 @@
     "primeira-liga",
     "serie-a"
   ],
-  "stale_previews": [
-    "2026-12-12-portsmouth-vs-birmingham-city",
-    "2026-12-12-preston-north-end-vs-middlesbrough",
-    "2026-12-12-west-ham-united-vs-bristol-city",
-    "2026-12-18-west-bromwich-albion-vs-sheffield-united",
-    "2026-12-19-bristol-city-vs-cardiff-city",
-    "2026-12-19-derby-county-vs-lincoln-city",
-    "2026-12-19-swansea-city-vs-preston-north-end"
-  ],
+  "stale_previews": [],
   "reviews": {
-    "from_draft": 187,
-    "from_snapshot": 26,
+    "from_draft": 186,
+    "from_snapshot": 27,
     "unpublished": 1,
     "snapshot_stems": [
       "2026-12-06-estrela-amadora-vs-gil-vicente",
@@ -38,10 +30,11 @@
       "2026-12-09-lincoln-city-vs-stoke-city",
       "2026-12-12-blackburn-rovers-vs-derby-county",
       "2026-12-12-portsmouth-vs-birmingham-city",
-      "2026-12-12-preston-north-end-vs-middlesbrough",
       "2026-12-12-west-ham-united-vs-bristol-city",
       "2026-12-12-wolverhampton-wanderers-vs-millwall",
       "2026-12-18-west-bromwich-albion-vs-sheffield-united",
+      "2026-12-19-derby-county-vs-lincoln-city",
+      "2026-12-19-swansea-city-vs-preston-north-end",
       "2026-12-29-middlesbrough-vs-bolton-wanderers",
       "2026-12-29-norwich-city-vs-charlton-athletic",
       "2026-12-29-swansea-city-vs-queens-park-rangers",
