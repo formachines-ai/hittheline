@@ -1,7 +1,7 @@
 {
   "data_date": "2026-12-09",
-  "built_at": "2026-12-10T18:03:22Z",
-  "source_commit": "34cdca697921ae95a378e1fcd73be135b24f0908",
+  "built_at": "2026-12-10T18:48:30Z",
+  "source_commit": "eaa57a15f3288180b198a7f2e3ddcd8f4363c20a",
   "leagues": [
     "2-bundesliga",
     "belgian-pro-league",
@@ -16,8 +16,8 @@
   ],
   "stale_previews": [],
   "reviews": {
-    "from_draft": 186,
-    "from_snapshot": 27,
+    "from_draft": 183,
+    "from_snapshot": 30,
     "unpublished": 1,
     "snapshot_stems": [
       "2026-12-06-estrela-amadora-vs-gil-vicente",
@@ -27,7 +27,10 @@
       "2026-12-08-queens-park-rangers-vs-wolverhampton-wanderers",
       "2026-12-08-swansea-city-vs-bolton-wanderers",
       "2026-12-08-wrexham-vs-charlton-athletic",
+      "2026-12-09-derby-county-vs-bristol-city",
       "2026-12-09-lincoln-city-vs-stoke-city",
+      "2026-12-09-preston-north-end-vs-portsmouth",
+      "2026-12-09-southampton-vs-burnley",
       "2026-12-12-blackburn-rovers-vs-derby-county",
       "2026-12-12-portsmouth-vs-birmingham-city",
       "2026-12-12-west-ham-united-vs-bristol-city",
