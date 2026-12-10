@@ -85,6 +85,7 @@
 - [/premier-league/goals/](https://hittheline.com/premier-league/goals/): Premier League total goals: every team against every line.
 - [/premier-league/numbers-vs-outcome/](https://hittheline.com/premier-league/numbers-vs-outcome/): Premier League numbers vs outcome: pre-match claims on corners, cards and goals and whether they landed, misses included.
 - [/premier-league/streaks/](https://hittheline.com/premier-league/streaks/): Premier League current runs over or under a line.
+- [/previews-and-reviews/](https://hittheline.com/previews-and-reviews/): Previews And Reviews league hub with links to every summary and the streaks page.
 - [/primeira-liga/](https://hittheline.com/primeira-liga/): Primeira Liga league hub with links to every summary and the streaks page.
 - [/primeira-liga/archive/](https://hittheline.com/primeira-liga/archive/): Primeira Liga archive: finished matches, what the numbers said before kick-off and what happened.
 - [/primeira-liga/btts/](https://hittheline.com/primeira-liga/btts/): Primeira Liga both teams to score: every team against every line.
@@ -350,7 +351,7 @@
 
 ## Notes
 
-- Leagues: 2. Bundesliga, Belgian Pro League, Bundesliga, Championship, How We Count, La Liga, Ligue 1, Ligue 2, Premier League, Primeira Liga, Serie A.
+- Leagues: 2. Bundesliga, Belgian Pro League, Bundesliga, Championship, How We Count, La Liga, Ligue 1, Ligue 2, Premier League, Previews And Reviews, Primeira Liga, Serie A.
 - Each page shows "Data as of D Mon YYYY" (for example "Data as of 25 Nov 2026"); matches with data defects are not published.
 - Statistics only, no gambling content, no tracking.
 - Sitemap: https://hittheline.com/sitemap.xml
