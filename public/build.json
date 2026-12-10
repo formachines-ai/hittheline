@@ -1,7 +1,7 @@
 {
   "data_date": "2026-12-09",
-  "built_at": "2026-12-10T12:48:38Z",
-  "source_commit": "d2ac3df300c2d8f96e867b03c4c9d08e9b98299e",
+  "built_at": "2026-12-10T13:43:34Z",
+  "source_commit": "39ccbefbc1eb395e7419b02b2abc268b6531203d",
   "leagues": [
     "2-bundesliga",
     "belgian-pro-league",
@@ -15,10 +15,6 @@
     "serie-a"
   ],
   "stale_previews": [
-    "2026-12-11-bolton-wanderers-vs-wrexham",
-    "2026-12-12-blackburn-rovers-vs-derby-county",
-    "2026-12-12-cardiff-city-vs-southampton",
-    "2026-12-13-lincoln-city-vs-norwich-city",
     "2026-12-19-birmingham-city-vs-west-ham-united",
     "2026-12-19-bristol-city-vs-cardiff-city",
     "2026-12-19-derby-county-vs-lincoln-city",
@@ -95,8 +91,8 @@
     "2027-02-13-wrexham-vs-west-ham-united"
   ],
   "reviews": {
-    "from_draft": 181,
-    "from_snapshot": 25,
+    "from_draft": 179,
+    "from_snapshot": 28,
     "unpublished": 1,
     "snapshot_stems": [
       "2026-12-06-estrela-amadora-vs-gil-vicente",
@@ -107,6 +103,9 @@
       "2026-12-08-swansea-city-vs-bolton-wanderers",
       "2026-12-08-wrexham-vs-charlton-athletic",
       "2026-12-09-lincoln-city-vs-stoke-city",
+      "2026-12-11-bolton-wanderers-vs-wrexham",
+      "2026-12-12-blackburn-rovers-vs-derby-county",
+      "2026-12-12-cardiff-city-vs-southampton",
       "2026-12-12-portsmouth-vs-birmingham-city",
       "2026-12-12-preston-north-end-vs-middlesbrough",
       "2026-12-12-west-ham-united-vs-bristol-city",
@@ -129,7 +128,7 @@
       "2026-12-12-queens-park-rangers-vs-watford"
     ],
     "snapshot_store": {
-      "count": 207,
+      "count": 208,
       "stems": [
         "2026-11-21-bolton-wanderers-vs-portsmouth",
         "2026-11-21-lincoln-city-vs-wrexham",
@@ -208,6 +207,7 @@
         "2026-12-12-cs-maritimo-vs-rio-ave-fc",
         "2026-12-12-gd-estoril-praia-vs-santa-clara",
         "2026-12-12-gil-vicente-vs-sporting-cp",
+        "2026-12-12-liverpool-vs-leeds-united",
         "2026-12-12-pau-vs-saint-etienne",
         "2026-12-12-portsmouth-vs-birmingham-city",
         "2026-12-12-preston-north-end-vs-middlesbrough",
