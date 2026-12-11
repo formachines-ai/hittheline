@@ -54,3 +54,43 @@
   });
   document.addEventListener("click", function (e) { if (!box.contains(e.target)) close(); });
 })();
+/* T-0737: «Argue with the numbers» strip. Sends the form to our own /feedback (same origin, JSON, no cookies:
+   credentials "omit"; nothing kept in storage). Any failure (404 while the receiver is not routed, 5xx, network)
+   shows a calm message in place; the page never reloads to an error page. Without JS the form posts natively. */
+(function () {
+  var f = document.querySelector("form[data-fb]");
+  if (!f || !window.fetch || !window.FormData || !window.URLSearchParams) return;
+  var st = f.querySelector(".fb-status"), btn = f.querySelector("button[type=submit]");
+  var q = new URLSearchParams(location.search);
+  function show(ok, msg) {
+    st.hidden = false;
+    st.className = "fb-status " + (ok ? "fb-ok" : "fb-err");
+    st.setAttribute("role", ok ? "status" : "alert");
+    st.textContent = msg;
+  }
+  if (q.get("feedback") === "thanks") {
+    var d = f.closest("details");
+    if (d) d.open = true;
+    show(true, "Thank you, your answer has been sent. We read every reply.");
+  }
+  f.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var data = {};
+    new FormData(f).forEach(function (v, k) { if (typeof v === "string" && v.trim()) data[k] = v.trim(); });
+    if (!data.answer && !data.text) { show(false, "Pick an answer or write a line first."); return; }
+    if (q.get("utm_source")) data.utm_source = q.get("utm_source").slice(0, 100);
+    if (q.get("gclid")) data.gclid = q.get("gclid").slice(0, 200);
+    btn.disabled = true;
+    fetch(f.getAttribute("action"), {method: "POST", credentials: "omit", headers: {"Content-Type": "application/json"},
+                                     body: JSON.stringify(data)})
+      .then(function (r) {
+        if (!r.ok) throw new Error("status " + r.status);
+        f.reset();
+        show(true, "Thank you, your answer has been sent. We read every reply.");
+      })
+      .catch(function () {
+        show(false, "Sorry, your answer was not sent. Please try again later; your text is kept above.");
+      })
+      .then(function () { btn.disabled = false; });
+  });
+})();

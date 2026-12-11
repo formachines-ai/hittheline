@@ -594,6 +594,33 @@ nav.leagues .nav-articles{border-right:1px solid currentColor;padding-right:var(
 .lp-filter a{display:inline-flex;align-items:center;min-height:var(--tap);padding:0 var(--s4);border:1px solid var(--line-strong);border-radius:var(--r-s);background:var(--surface)}
 .lp-filter a[aria-current]{background:var(--navy);color:var(--on-navy);border-color:var(--navy);font-weight:700}
 .lp-day{font-size:var(--fs-m);margin:var(--s4) 0 var(--s2);color:var(--muted)}
+/* T-0737: feedback strip «Argue with the numbers» (T-0674 panel, T-0729 variant 1, owner Q-0412). No floating button. */
+.fb{background:var(--card);border:1px solid var(--line-strong);border-radius:var(--r-m);margin:var(--s3) 0;max-width:100%;box-sizing:border-box}
+.fb>summary{list-style:none;cursor:pointer;min-height:var(--tap);display:flex;align-items:center;gap:var(--s2);padding:0 var(--s4);font-weight:600;font-size:var(--fs-m);color:var(--navy)}
+.fb>summary::-webkit-details-marker{display:none}
+.fb>summary::after{content:"+";margin-left:auto;font-size:var(--fs-l);line-height:1}
+.fb[open]>summary::after{content:"−"}
+.fb>summary:focus-visible,.fb input:focus-visible,.fb textarea:focus-visible,.fb button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.fb form{padding:0 var(--s4) var(--s4)}
+.fb fieldset{border:0;margin:0 0 var(--s4);padding:0;min-width:0}
+.fb legend{font-weight:600;font-size:var(--fs-m);margin-bottom:var(--s2);padding:0}
+.fb-choices{display:flex;flex-wrap:wrap;gap:var(--s2)}
+.fb-choice{position:relative}
+.fb-choice input{position:absolute;opacity:0;width:1px;height:1px}
+.fb-choice span{display:inline-flex;align-items:center;gap:var(--s1);min-height:var(--tap);min-width:var(--tap);box-sizing:border-box;padding:0 var(--s4);border:1px solid var(--line-strong);border-radius:var(--r-s);background:var(--surface);font-size:var(--fs-m);cursor:pointer}
+.fb-choice input:checked+span{background:var(--navy);border-color:var(--navy);color:var(--on-navy);font-weight:600}
+.fb-choice input:checked+span::before{content:"✓"}
+.fb-choice input:focus-visible+span{outline:3px solid var(--focus);outline-offset:2px}
+.fb label.fb-field{display:block;font-weight:600;font-size:var(--fs-m);margin-bottom:var(--s1)}
+.fb .fb-opt,.fb .fb-hint{font-weight:400;color:var(--muted)}
+.fb textarea,.fb input[type=email]{display:block;width:100%;box-sizing:border-box;min-height:var(--tap);margin:0 0 var(--s4);padding:var(--s2) var(--s3);font:inherit;font-size:var(--fs-m);color:var(--ink);background:var(--card);border:1px solid var(--line-strong);border-radius:var(--r-s)}
+.fb textarea{min-height:6rem;resize:vertical}
+.fb button{min-height:var(--tap);padding:0 var(--s5);font:inherit;font-size:var(--fs-m);font-weight:600;background:var(--navy);color:var(--on-navy);border:0;border-radius:var(--r-s);cursor:pointer}
+.fb button:disabled{opacity:.6;cursor:wait}
+.fb-hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.fb-status{margin:var(--s3) 0 0;font-size:var(--fs-m);font-weight:600}
+.fb-status.fb-ok{color:var(--over)}
+.fb-status.fb-err{color:var(--under)}
 /* T-0736 (T-0730 mock, OBS-2303): Match previews / Latest reviews on the home page and league hubs.
    Cards on desktop; at <= 480 px one compact item per article (label, date, title). Titles wrap, never an ellipsis. */
 .art-block{margin:var(--s4) 0}
