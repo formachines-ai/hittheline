@@ -58,17 +58,18 @@
    credentials "omit"; nothing kept in storage). Any failure (404 while the receiver is not routed, 5xx, network)
    shows a calm message in place; the page never reloads to an error page. Without JS the form posts natively. */
 (function () {
-  var f = document.querySelector("form[data-fb]");
-  if (!f || !window.fetch || !window.FormData || !window.URLSearchParams) return;
-  var st = f.querySelector(".fb-status"), btn = f.querySelector("button[type=submit]");
+  if (!window.fetch || !window.FormData || !window.URLSearchParams) return;
   var q = new URLSearchParams(location.search);
+  /* T-0758: two strips per page (top and bottom), each form works on its own; «thanks» opens the top one. */
+  Array.prototype.forEach.call(document.querySelectorAll("form[data-fb]"), function (f, idx) {
+  var st = f.querySelector(".fb-status"), btn = f.querySelector("button[type=submit]");
   function show(ok, msg) {
     st.hidden = false;
     st.className = "fb-status " + (ok ? "fb-ok" : "fb-err");
     st.setAttribute("role", ok ? "status" : "alert");
     st.textContent = msg;
   }
-  if (q.get("feedback") === "thanks") {
+  if (idx === 0 && q.get("feedback") === "thanks") {
     var d = f.closest("details");
     if (d) d.open = true;
     show(true, "Thank you, your answer has been sent. We read every reply.");
@@ -92,6 +93,7 @@
         show(false, "Sorry, your answer was not sent. Please try again later; your text is kept above.");
       })
       .then(function () { btn.disabled = false; });
+  });
   });
 })();
 /* T-0745 (owner Q-0412, T-0729 mock): on an ad visit (utm_source or gclid in the address) one card «What were you

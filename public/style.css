@@ -659,3 +659,10 @@ nav.leagues .nav-articles{border-right:1px solid currentColor;padding-right:var(
 .jump ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 var(--s3);font-size:var(--fs-s);line-height:1.4}
 .jump li{max-width:100%;min-width:0}
 .jump a{display:inline-block;padding:var(--s1) 0;overflow-wrap:anywhere}
+/* T-0759 (OBS-2383): match «Team pages» — one row per team, crest inline left of its links */
+.links.teamlinks li.tl{display:flex;flex-wrap:nowrap;align-items:center;gap:var(--s1,4px) var(--s3);min-height:var(--tap);padding:var(--s2) var(--s4);background:var(--card)}
+.links.teamlinks .tl-team{display:inline-flex;align-items:center;gap:var(--s2);font-weight:600;flex:0 1 auto;min-width:0;max-width:45%;align-self:flex-start;min-height:var(--tap)}
+.links.teamlinks .tl-links{display:flex;flex-wrap:wrap;align-items:center;flex:1 1 0;min-width:0}
+.links.teamlinks .tl a{display:inline-flex;align-items:center;min-height:var(--tap);padding:0;background:none;color:var(--navy);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.links.teamlinks .tl a::after{content:none}
+.links.teamlinks .tl-sep{padding:0 var(--s2);color:var(--muted,inherit)}
