@@ -653,3 +653,9 @@ nav.leagues .nav-articles{border-right:1px solid currentColor;padding-right:var(
   .art-lg{display:none}
   .art-t{flex:1 1 12rem;padding-top:0;font-weight:600}
 }
+/* T-0750: «Jump to team» list on league corners/cards summaries */
+.jump{margin:0 0 var(--s4)}
+.jump h2{font-size:var(--fs-s);color:var(--muted);margin:0 0 var(--s1);font-weight:700}
+.jump ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 var(--s3);font-size:var(--fs-s);line-height:1.4}
+.jump li{max-width:100%;min-width:0}
+.jump a{display:inline-block;padding:var(--s1) 0;overflow-wrap:anywhere}
