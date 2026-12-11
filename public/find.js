@@ -94,3 +94,53 @@
       .then(function () { btn.disabled = false; });
   });
 })();
+/* T-0745 (owner Q-0412, T-0729 mock): on an ad visit (utm_source or gclid in the address) one card «What were you
+   looking for?» right under the page head. One tap sends the page, the choice and the source to our own /feedback
+   (same origin, JSON, credentials "omit", nothing kept in storage; failure → calm message in place, like the strip).
+   The values are exactly the T-0675 receiver's LOOKING_FOR (match preview → "preview"). × closes the card. */
+(function () {
+  if (!window.fetch || !window.URLSearchParams) return;
+  var q = new URLSearchParams(location.search), utm = q.get("utm_source"), gclid = q.get("gclid");
+  if (!utm && !gclid) return;
+  var h1 = document.querySelector("main h1");
+  if (!h1) return;
+  var OPTIONS = [["Corners", "corners"], ["Cards", "cards"], ["BTTS", "btts"], ["Match preview", "preview"], ["Other", "other"]];
+  var card = document.createElement("section"), x = document.createElement("button"), p = document.createElement("p");
+  var ch = document.createElement("div"), st = document.createElement("p"), btns = [];
+  card.className = "ask"; card.id = "ask"; card.setAttribute("aria-labelledby", "ask-q");
+  x.type = "button"; x.className = "ask-x"; x.setAttribute("aria-label", "Close"); x.textContent = "×";
+  p.id = "ask-q"; p.className = "ask-q"; p.textContent = "What were you looking for?";
+  ch.className = "ask-ch";
+  st.className = "ask-status"; st.hidden = true; st.setAttribute("aria-live", "polite");
+  function show(ok, msg) {
+    st.hidden = false; st.className = "ask-status " + (ok ? "fb-ok" : "fb-err");
+    st.setAttribute("role", ok ? "status" : "alert"); st.textContent = msg;
+  }
+  function send(value) {
+    var data = {page: location.pathname, looking_for: value};
+    if (utm) data.utm_source = utm.slice(0, 100);
+    if (gclid) data.gclid = gclid.slice(0, 200);
+    btns.forEach(function (b) { b.disabled = true; });
+    fetch("/feedback", {method: "POST", credentials: "omit", headers: {"Content-Type": "application/json"},
+                        body: JSON.stringify(data)})
+      .then(function (r) {
+        if (!r.ok) throw new Error("status " + r.status);
+        ch.hidden = true;
+        show(true, "Thanks, noted.");
+      })
+      .catch(function () {
+        btns.forEach(function (b) { b.disabled = false; });
+        show(false, "Sorry, your answer was not sent. Please try again later.");
+      });
+  }
+  OPTIONS.forEach(function (o) {
+    var b = document.createElement("button");
+    b.type = "button"; b.textContent = o[0]; b.setAttribute("data-value", o[1]);
+    b.addEventListener("click", function () { send(o[1]); });
+    btns.push(b); ch.appendChild(b);
+  });
+  x.addEventListener("click", function () { card.parentNode.removeChild(card); });
+  card.appendChild(x); card.appendChild(p); card.appendChild(ch); card.appendChild(st);
+  var head = h1.closest(".pagehead, .who") || h1;
+  head.parentNode.insertBefore(card, head.nextSibling);
+})();

@@ -621,6 +621,18 @@ nav.leagues .nav-articles{border-right:1px solid currentColor;padding-right:var(
 .fb-status{margin:var(--s3) 0 0;font-size:var(--fs-m);font-weight:600}
 .fb-status.fb-ok{color:var(--over)}
 .fb-status.fb-err{color:var(--under)}
+/* T-0745: ad-visit question «What were you looking for?» under the page head (T-0729 mock); compact so the h1 stays
+   on the first phone screen. */
+.ask{background:var(--card);border:2px solid var(--navy);border-radius:var(--r-m);padding:var(--s3);margin:0 0 var(--s4)}
+.ask-q{margin:0 0 var(--s2);font-weight:600;font-size:var(--fs-m)}
+.ask-x{float:right;min-height:var(--tap);min-width:var(--tap);margin:calc(-1 * var(--s3)) calc(-1 * var(--s3)) 0 0;background:none;border:0;font:inherit;font-size:var(--fs-l);line-height:1;color:var(--ink);cursor:pointer}
+.ask-ch{display:flex;flex-wrap:wrap;gap:var(--s2)}
+.ask-ch button{min-height:var(--tap);padding:0 var(--s3);font:inherit;font-size:var(--fs-m);background:var(--surface);color:var(--ink);border:1px solid var(--line-strong);border-radius:var(--r-s);cursor:pointer}
+.ask-ch button:disabled{opacity:.6;cursor:wait}
+.ask button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.ask-status{margin:var(--s2) 0 0;font-size:var(--fs-m);font-weight:600}
+.ask-status.fb-ok{color:var(--over)}
+.ask-status.fb-err{color:var(--under)}
 /* T-0736 (T-0730 mock, OBS-2303): Match previews / Latest reviews on the home page and league hubs.
    Cards on desktop; at <= 480 px one compact item per article (label, date, title). Titles wrap, never an ellipsis. */
 .art-block{margin:var(--s4) 0}
