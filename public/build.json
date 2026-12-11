@@ -1,7 +1,7 @@
 {
-  "data_date": "2026-12-09",
-  "built_at": "2026-12-11T18:48:35Z",
-  "source_commit": "130701deed3a665980c422faadb3247d45365c0d",
+  "data_date": "2026-12-11",
+  "built_at": "2026-12-11T21:48:37Z",
+  "source_commit": "c182c298a09e70d90db2228d5cdcb183ca8bad3d",
   "leagues": [
     "2-bundesliga",
     "belgian-pro-league",
@@ -14,7 +14,10 @@
     "primeira-liga",
     "serie-a"
   ],
-  "stale_previews": [],
+  "stale_previews": [
+    "2026-12-12-pau-vs-saint-etienne",
+    "2026-12-12-red-star-vs-grenoble-foot-38"
+  ],
   "reviews": {
     "from_draft": 187,
     "from_snapshot": 26,
