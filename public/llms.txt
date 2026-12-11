@@ -48,7 +48,7 @@
 - [/championship/goals/](https://hittheline.com/championship/goals/): Championship total goals: every team against every line.
 - [/championship/numbers-vs-outcome/](https://hittheline.com/championship/numbers-vs-outcome/): Championship numbers vs outcome: pre-match claims on corners, cards and goals and whether they landed, misses included.
 - [/championship/streaks/](https://hittheline.com/championship/streaks/): Championship current runs over or under a line.
-- [/how-we-count/](https://hittheline.com/how-we-count/): How We Count league hub with links to every summary and the streaks page.
+- [/how-we-count/](https://hittheline.com/how-we-count/): How we count: how a line rate is counted, halves, home and away, against equals and which matches are left out.
 - [/la-liga/](https://hittheline.com/la-liga/): La Liga league hub with links to every summary and the streaks page.
 - [/la-liga/btts/](https://hittheline.com/la-liga/btts/): La Liga both teams to score: every team against every line.
 - [/la-liga/cards-by-half/](https://hittheline.com/la-liga/cards-by-half/): La Liga cards by half: first and second half, every team against every line.
@@ -351,7 +351,7 @@
 
 ## Notes
 
-- Leagues: 2. Bundesliga, Belgian Pro League, Bundesliga, Championship, How We Count, La Liga, Ligue 1, Ligue 2, Premier League, Primeira Liga, Serie A.
+- Leagues: 2. Bundesliga, Belgian Pro League, Bundesliga, Championship, La Liga, Ligue 1, Ligue 2, Premier League, Primeira Liga, Serie A.
 - Each page shows "Data as of D Mon YYYY" (for example "Data as of 25 Nov 2026"); matches with data defects are not published.
 - Statistics only, no gambling content, no tracking.
 - Sitemap: https://hittheline.com/sitemap.xml

@@ -594,3 +594,23 @@ nav.leagues .nav-articles{border-right:1px solid currentColor;padding-right:var(
 .lp-filter a{display:inline-flex;align-items:center;min-height:var(--tap);padding:0 var(--s4);border:1px solid var(--line-strong);border-radius:var(--r-s);background:var(--surface)}
 .lp-filter a[aria-current]{background:var(--navy);color:var(--on-navy);border-color:var(--navy);font-weight:700}
 .lp-day{font-size:var(--fs-m);margin:var(--s4) 0 var(--s2);color:var(--muted)}
+/* T-0736 (T-0730 mock, OBS-2303): Match previews / Latest reviews on the home page and league hubs.
+   Cards on desktop; at <= 480 px one compact item per article (label, date, title). Titles wrap, never an ellipsis. */
+.art-block{margin:var(--s4) 0}
+.art-block h2{display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--s2);justify-content:space-between}
+.art-block h2 .art-all{font-size:var(--fs-m);font-family:var(--font);font-weight:600;min-height:var(--tap);display:inline-flex;align-items:center}
+.art-list{list-style:none;margin:0;padding:0;display:grid;gap:var(--s3)}
+@media (min-width:720px){.art-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.art{background:var(--card);border:1px solid var(--line-strong);border-radius:var(--r-m);padding:var(--s3) var(--s4);min-width:0}
+.art a{display:block;text-decoration:none;min-height:var(--tap)}
+.art-meta{display:flex;flex-wrap:wrap;gap:var(--s2);align-items:center;color:var(--muted);font-size:var(--fs-m)}
+.art-t{display:block;font-weight:700;font-size:var(--fs-m);padding-top:var(--s2);text-decoration:underline;
+  white-space:normal;overflow-wrap:anywhere;min-width:0}
+@media (max-width:480px){
+  .art-list{gap:0;border-top:1px solid var(--line)}
+  .art{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:var(--s1) 0}
+  .art a{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:var(--s2)}
+  .art-meta{flex:none;gap:var(--s1)}
+  .art-lg{display:none}
+  .art-t{flex:1 1 12rem;padding-top:0;font-weight:600}
+}
