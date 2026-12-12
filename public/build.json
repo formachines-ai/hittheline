@@ -1,7 +1,7 @@
 {
-  "data_date": "2026-12-11",
-  "built_at": "2026-12-12T12:48:34Z",
-  "source_commit": "5e1b8fecb24969735b5d3ca2aba05c81b7e70884",
+  "data_date": "2026-12-12",
+  "built_at": "2026-12-12T15:49:01Z",
+  "source_commit": "61ee560bd5aa25b1bc48db9ab1be2ebf2a29efe2",
   "leagues": [
     "2-bundesliga",
     "belgian-pro-league",
@@ -15,14 +15,17 @@
     "serie-a"
   ],
   "stale_previews": [
-    "2026-12-12-blackburn-rovers-vs-derby-county",
-    "2026-12-12-pau-vs-saint-etienne",
-    "2026-12-12-portsmouth-vs-birmingham-city",
-    "2026-12-12-red-star-vs-grenoble-foot-38",
-    "2026-12-12-west-ham-united-vs-bristol-city",
     "2026-12-13-lincoln-city-vs-norwich-city",
     "2026-12-18-west-bromwich-albion-vs-sheffield-united",
-    "2026-12-19-birmingham-city-vs-west-ham-united"
+    "2026-12-19-birmingham-city-vs-west-ham-united",
+    "2026-12-19-middlesbrough-vs-portsmouth",
+    "2026-12-26-bolton-wanderers-vs-burnley",
+    "2026-12-26-cardiff-city-vs-millwall",
+    "2026-12-26-lincoln-city-vs-west-bromwich-albion",
+    "2026-12-26-portsmouth-vs-watford",
+    "2026-12-26-preston-north-end-vs-derby-county",
+    "2026-12-26-queens-park-rangers-vs-bristol-city",
+    "2026-12-26-stoke-city-vs-wrexham"
   ],
   "reviews": {
     "from_draft": 187,
