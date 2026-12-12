@@ -1,7 +1,7 @@
 {
   "data_date": "2026-12-11",
-  "built_at": "2026-12-11T21:48:37Z",
-  "source_commit": "c182c298a09e70d90db2228d5cdcb183ca8bad3d",
+  "built_at": "2026-12-12T06:08:35Z",
+  "source_commit": "e0c570c0c65c546667c13bab1a7f15c216ccddf7",
   "leagues": [
     "2-bundesliga",
     "belgian-pro-league",
@@ -15,8 +15,14 @@
     "serie-a"
   ],
   "stale_previews": [
+    "2026-12-12-blackburn-rovers-vs-derby-county",
     "2026-12-12-pau-vs-saint-etienne",
-    "2026-12-12-red-star-vs-grenoble-foot-38"
+    "2026-12-12-portsmouth-vs-birmingham-city",
+    "2026-12-12-red-star-vs-grenoble-foot-38",
+    "2026-12-12-west-ham-united-vs-bristol-city",
+    "2026-12-13-lincoln-city-vs-norwich-city",
+    "2026-12-18-west-bromwich-albion-vs-sheffield-united",
+    "2026-12-19-birmingham-city-vs-west-ham-united"
   ],
   "reviews": {
     "from_draft": 187,
