@@ -1,7 +1,7 @@
 {
-  "data_date": "2026-12-12",
-  "built_at": "2026-12-13T12:48:34Z",
-  "source_commit": "c14b29563a0b6591bd137778a35e4ba9aa23a41b",
+  "data_date": "2026-12-13",
+  "built_at": "2026-12-13T15:48:39Z",
+  "source_commit": "f281565329442449ed6fa12a298e47c631d4f0bf",
   "leagues": [
     "2-bundesliga",
     "belgian-pro-league",
@@ -15,8 +15,6 @@
     "serie-a"
   ],
   "stale_previews": [
-    "2026-12-13-lincoln-city-vs-norwich-city",
-    "2026-12-13-sunderland-vs-nottingham-forest",
     "2026-12-18-west-bromwich-albion-vs-sheffield-united",
     "2026-12-19-birmingham-city-vs-west-ham-united",
     "2026-12-19-bristol-city-vs-cardiff-city",
